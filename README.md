@@ -44,7 +44,7 @@ For MySQL 8.4 fill in the `DB_` lines in `.env`. PHP accepts uploads up to 2 MB 
 there are no uploads, passwords or changes to logins, only three made-up workbooks to bring in; old copies make room for new ones, and it is always 28 December 2026.
 
 ```sh
-export DEMO=1
+echo DEMO=1 >> .env        # artisan serve doesn't pass it on from the shell
 php artisan demo:prepare  # the starting copy
 php artisan serve
 ```
