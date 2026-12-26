@@ -1,0 +1,459 @@
+{
+ "rows": [
+  {
+   "sheet": "Customers",
+   "row": 2,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "J Penrose",
+    "phone": "01632960501",
+    "email": "jp@mail.example",
+    "address": "6 Tollgate",
+    "postcode": "ZZ10 1EA"
+   }
+  },
+  {
+   "sheet": "Customers",
+   "row": 3,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "John Penrose",
+    "phone": "01632960502",
+    "email": "john@penrose.example",
+    "address": "41 Sea View",
+    "postcode": "ZZ11 2EB",
+    "notes": "No relation to the Tollgate one"
+   }
+  },
+  {
+   "sheet": "Customers",
+   "row": 4,
+   "table": "customers",
+   "ends": "imported",
+   "clean": false,
+   "values": {
+    "name": "Quillan Bakery",
+    "phone": "01632960503",
+    "email": "orders@quillan.example",
+    "address": "7 Market Hill",
+    "postcode": "ZZ10 1EC",
+    "contact": "Rosa Quill"
+   }
+  },
+  {
+   "sheet": "Customers",
+   "row": 5,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Westering Marina",
+    "contact": "Ned Sayle",
+    "phone": "01632960504",
+    "email": "ned@westering.example",
+    "address": "Harbour Office",
+    "postcode": "ZZ10 1ED"
+   }
+  },
+  {
+   "sheet": "Customers",
+   "row": 6,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Amberley Dance Studio",
+    "contact": "Fay",
+    "phone": "01632960505",
+    "address": "Old Drill Hall",
+    "postcode": "ZZ10 1EF"
+   }
+  },
+  {
+   "sheet": "Customers",
+   "row": 7,
+   "table": "customers",
+   "ends": "merged",
+   "clean": false,
+   "into": "Customers row 4"
+  },
+  {
+   "sheet": "Customers",
+   "row": 8,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Mrs Edith Fallow",
+    "phone": "01632960506",
+    "email": "edith@fallow.example",
+    "address": "2 Rose Cottages",
+    "postcode": "ZZ10 1EG"
+   }
+  },
+  {
+   "sheet": "Customers",
+   "row": 9,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Cobbold Print Works",
+    "contact": "Ade",
+    "phone": "01632960507",
+    "email": "ade@cobbold.example",
+    "address": "Unit 6, Forge Lane",
+    "postcode": "ZZ10 1EH"
+   }
+  },
+  {
+   "sheet": "Customers",
+   "row": 10,
+   "table": "customers",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Jobs + invoices",
+   "row": 2,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "5001",
+    "customer": "J Penrose",
+    "title": "Extra sockets in study",
+    "starts_on": "2025-10-06",
+    "ends_on": "2025-10-06",
+    "worker": "Hal Wickes",
+    "status": "invoiced",
+    "price": 14500
+   }
+  },
+  {
+   "sheet": "Jobs + invoices",
+   "row": 3,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "5002",
+    "customer": "John Penrose",
+    "title": "Full rewire",
+    "starts_on": "2025-10-13",
+    "ends_on": "2025-10-31",
+    "worker": "Hal Wickes",
+    "status": "invoiced",
+    "price": 465000
+   }
+  },
+  {
+   "sheet": "Jobs + invoices",
+   "row": 4,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "5003",
+    "customer": "Quillan Bakery",
+    "title": "Three phase oven supply",
+    "starts_on": "2025-11-03",
+    "ends_on": "2025-11-05",
+    "worker": "Noor Aziz",
+    "status": "invoiced",
+    "price": 112000
+   }
+  },
+  {
+   "sheet": "Jobs + invoices",
+   "row": 5,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "5004",
+    "customer": "Westering Marina",
+    "title": "Pontoon lighting",
+    "starts_on": "2025-11-10",
+    "ends_on": "2025-11-21",
+    "worker": "Noor Aziz",
+    "status": "invoiced",
+    "price": 338000
+   }
+  },
+  {
+   "sheet": "Jobs + invoices",
+   "row": 6,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "5005",
+    "customer": "Amberley Dance Studio",
+    "title": "Fault on stage lights",
+    "starts_on": "2025-11-24",
+    "ends_on": "2025-11-24",
+    "worker": "Hal Wickes",
+    "status": "done",
+    "price": 9500
+   }
+  },
+  {
+   "sheet": "Jobs + invoices",
+   "row": 7,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "5006",
+    "customer": "Mrs Edith Fallow",
+    "title": "Replace fusebox",
+    "starts_on": "2025-12-02",
+    "ends_on": "2025-12-02",
+    "worker": "Hal Wickes",
+    "status": "invoiced",
+    "price": 52000
+   }
+  },
+  {
+   "sheet": "Jobs + invoices",
+   "row": 8,
+   "table": "jobs",
+   "ends": "merged",
+   "clean": false,
+   "into": "Jobs + invoices row 6"
+  },
+  {
+   "sheet": "Jobs + invoices",
+   "row": 9,
+   "table": "jobs",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Jobs + invoices",
+   "row": 10,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "5008",
+    "customer": "Westering Marina",
+    "title": "Fuel berth inspection",
+    "starts_on": "2026-01-20",
+    "worker": "Noor Aziz",
+    "status": "booked",
+    "price": 24000
+   }
+  },
+  {
+   "sheet": "Jobs + invoices",
+   "row": 11,
+   "table": "jobs",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Jobs + invoices",
+   "row": 12,
+   "table": "jobs",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Jobs + invoices",
+   "row": 13,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": false,
+   "values": {
+    "number": "5010",
+    "customer": "Cobbold Print Works",
+    "title": "Emergency lights",
+    "starts_on": "2026-02-02",
+    "worker": "Hal Wickes",
+    "status": "booked",
+    "price": 31813
+   }
+  },
+  {
+   "sheet": "Jobs + invoices",
+   "row": 14,
+   "table": "jobs",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Jobs + invoices",
+   "row": 18,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "901",
+    "customer": "J Penrose",
+    "issued_on": "2025-10-07",
+    "job": "5001",
+    "net": 14500,
+    "vat": 2900,
+    "gross": 17400,
+    "status": "paid"
+   }
+  },
+  {
+   "sheet": "Jobs + invoices",
+   "row": 19,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "902",
+    "customer": "John Penrose",
+    "issued_on": "2025-11-03",
+    "job": "5002",
+    "net": 465000,
+    "vat": 93000,
+    "gross": 558000,
+    "status": "paid"
+   }
+  },
+  {
+   "sheet": "Jobs + invoices",
+   "row": 20,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "903",
+    "customer": "Quillan Bakery",
+    "issued_on": "2025-11-06",
+    "job": "5003",
+    "net": 112000,
+    "vat": 22400,
+    "gross": 134400,
+    "status": "unpaid"
+   }
+  },
+  {
+   "sheet": "Jobs + invoices",
+   "row": 21,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "904",
+    "customer": "Westering Marina",
+    "issued_on": "2025-11-24",
+    "job": "5004",
+    "net": 338000,
+    "vat": 67600,
+    "gross": 405600,
+    "status": "paid"
+   }
+  },
+  {
+   "sheet": "Jobs + invoices",
+   "row": 22,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "905",
+    "issued_on": "2025-12-03",
+    "job": "5006",
+    "net": 52000,
+    "vat": 10400,
+    "gross": 62400,
+    "status": "paid",
+    "customer": "Mrs Edith Fallow"
+   }
+  },
+  {
+   "sheet": "Jobs + invoices",
+   "row": 23,
+   "table": "invoices",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Jobs + invoices",
+   "row": 24,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "907",
+    "customer": "Amberley Dance Studio",
+    "issued_on": "2025-11-25",
+    "job": "5005",
+    "net": 9500,
+    "vat": 1900,
+    "gross": 11400,
+    "status": "unpaid"
+   }
+  },
+  {
+   "sheet": "Jobs + invoices",
+   "row": 25,
+   "table": "invoices",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Jobs + invoices",
+   "row": 26,
+   "table": "invoices",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Jobs + invoices",
+   "row": 27,
+   "table": "invoices",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Jobs + invoices",
+   "row": 28,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "911",
+    "customer": "J Penrose",
+    "issued_on": "2026-02-11",
+    "net": 5000,
+    "vat": 1000,
+    "gross": 6000,
+    "status": "void"
+   }
+  }
+ ],
+ "listed": [
+  {
+   "sheet": "Customers",
+   "text": "Note: ring Westering before 8am only"
+  },
+  {
+   "sheet": "Jobs + invoices",
+   "text": "Second half of the book: what has been billed so far"
+  },
+  {
+   "sheet": "Jobs + invoices",
+   "text": "Grand total"
+  },
+  {
+   "sheet": "Customers",
+   "text": "Remember: certificates go out with the invoice"
+  },
+  {
+   "sheet": "Jobs + invoices",
+   "text": "Kitchen circuits finished a week late"
+  }
+ ]
+}

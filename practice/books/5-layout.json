@@ -1,0 +1,217 @@
+{
+ "rows": [
+  {
+   "sheet": "Office",
+   "row": 5,
+   "ends": "imported",
+   "values": {
+    "name": "Brightwater Dental Ltd",
+    "phone": "01632960101",
+    "email": "desk@brightwater.example",
+    "extra": {
+     "Gate code": "4471#"
+    }
+   }
+  },
+  {
+   "sheet": "Office",
+   "row": 6,
+   "ends": "imported",
+   "values": {
+    "name": "Kestrel Self Storage",
+    "phone": "01632960106"
+   }
+  },
+  {
+   "sheet": "Office",
+   "row": 7,
+   "ends": "needs_you",
+   "why": "only a name"
+  },
+  {
+   "sheet": "Office",
+   "row": 10,
+   "ends": "imported",
+   "values": {
+    "number": "A1",
+    "customer": "Kestrel Self Storage",
+    "title": "Lights",
+    "status": "done",
+    "table": "jobs"
+   }
+  },
+  {
+   "sheet": "Office",
+   "row": 10,
+   "ends": "imported",
+   "values": {
+    "name": "Tomasz Wilk",
+    "rate": 2650,
+    "table": "staff"
+   }
+  },
+  {
+   "sheet": "Office",
+   "row": 11,
+   "ends": "imported",
+   "values": {
+    "number": "A2",
+    "customer": "Kestrel Self Storage",
+    "title": "Sockets",
+    "status": "booked",
+    "table": "jobs"
+   }
+  },
+  {
+   "sheet": "Office",
+   "row": 11,
+   "ends": "imported",
+   "values": {
+    "name": "Priti Nair",
+    "rate": 2700,
+    "table": "staff"
+   }
+  },
+  {
+   "sheet": "Office",
+   "row": 13,
+   "ends": "imported",
+   "values": {
+    "number": "A3",
+    "customer": "Brightwater Dental Ltd"
+   }
+  },
+  {
+   "sheet": "Timesheet",
+   "row": 2,
+   "ends": "imported",
+   "values": {
+    "worker": "Tomasz Wilk",
+    "worked_on": "2026-05-18",
+    "seconds": 27000,
+    "job": "A1"
+   }
+  },
+  {
+   "sheet": "Timesheet",
+   "row": 3,
+   "ends": "imported",
+   "values": {
+    "worker": "Priti Nair",
+    "worked_on": "2026-05-18",
+    "seconds": 27000,
+    "job": "A1"
+   }
+  },
+  {
+   "sheet": "Timesheet",
+   "row": 4,
+   "ends": "imported",
+   "values": {
+    "worker": "Priti Nair",
+    "worked_on": "2026-05-19",
+    "seconds": 26100,
+    "job": "A1"
+   }
+  },
+  {
+   "sheet": "Timesheet",
+   "row": 5,
+   "ends": "imported",
+   "values": {
+    "worker": "Tomasz Wilk",
+    "worked_on": "2026-05-19",
+    "seconds": 28800,
+    "job": "A1"
+   }
+  },
+  {
+   "sheet": "Timesheet",
+   "row": 6,
+   "ends": "imported",
+   "values": {
+    "worker": "Priti Nair",
+    "seconds": 27000,
+    "job": null
+   }
+  },
+  {
+   "sheet": "Timesheet",
+   "row": 7,
+   "ends": "needs_you",
+   "why": "crossed out"
+  },
+  {
+   "sheet": "Timesheet",
+   "row": 8,
+   "ends": "needs_you",
+   "why": "row is hidden"
+  },
+  {
+   "sheet": "Timesheet",
+   "row": 9,
+   "ends": "needs_you",
+   "why": "not a likely working time"
+  },
+  {
+   "sheet": "Old quotes",
+   "row": 2,
+   "ends": "needs_you",
+   "why": "is hidden"
+  }
+ ],
+ "listed": [
+  {
+   "kind": "text outside the tables",
+   "sheet": "Office",
+   "row": 1,
+   "text": "Larkmoor Electrical, office book"
+  },
+  {
+   "kind": "column the app does not know",
+   "sheet": "Office",
+   "row": null,
+   "text": "Gate code"
+  },
+  {
+   "kind": "comment",
+   "sheet": "Office",
+   "row": 5,
+   "text": "Always ask for Orla"
+  },
+  {
+   "kind": "note",
+   "sheet": "Office",
+   "row": 14,
+   "text": "* A2 may move to June"
+  },
+  {
+   "kind": "cell outside the table",
+   "sheet": "Office",
+   "row": 15,
+   "text": "ring Una back"
+  },
+  {
+   "kind": "text box",
+   "sheet": "",
+   "row": null,
+   "text": "Van MOT due in March"
+  },
+  {
+   "kind": "totals row",
+   "sheet": "Timesheet",
+   "row": 10,
+   "text": "Total hours"
+  },
+  {
+   "kind": "sheet without a table the app knows",
+   "sheet": "Van stock",
+   "row": 2,
+   "text": "Cable clips | 400"
+  }
+ ],
+ "money": {
+  "Office|rate": 5350,
+  "Old quotes|net": 8000
+ }
+}

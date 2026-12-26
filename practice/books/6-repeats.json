@@ -1,0 +1,141 @@
+{
+ "rows": [
+  {
+   "sheet": "Contacts",
+   "row": 2,
+   "ends": "imported",
+   "values": {
+    "name": "Harbour & Vine Restaurant",
+    "phone": "01632960105",
+    "notes": "Closed Mondays"
+   }
+  },
+  {
+   "sheet": "Contacts",
+   "row": 3,
+   "ends": "needs_you",
+   "why": "not one complete phone number"
+  },
+  {
+   "sheet": "Contacts",
+   "row": 4,
+   "ends": "needs_you",
+   "why": "not one complete phone number"
+  },
+  {
+   "sheet": "Contacts",
+   "row": 5,
+   "ends": "needs_you",
+   "why": "the same name"
+  },
+  {
+   "sheet": "Jobs",
+   "row": 2,
+   "ends": "imported",
+   "values": {
+    "number": "0042",
+    "customer": "Harbour & Vine Restaurant",
+    "extra": {
+     "#": "1"
+    }
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 3,
+   "ends": "imported",
+   "values": {
+    "number": "43",
+    "status": "booked"
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 4,
+   "ends": "merged",
+   "into": "Jobs row 3"
+  },
+  {
+   "sheet": "Jobs",
+   "row": 5,
+   "ends": "needs_you",
+   "why": "44 is also on"
+  },
+  {
+   "sheet": "Jobs",
+   "row": 6,
+   "ends": "needs_you",
+   "why": "44 is also on"
+  },
+  {
+   "sheet": "Jobs",
+   "row": 7,
+   "ends": "needs_you",
+   "why": "waits for the customer"
+  },
+  {
+   "sheet": "Jobs",
+   "row": 8,
+   "ends": "needs_you",
+   "why": "not one the app knows"
+  },
+  {
+   "sheet": "Jobs",
+   "row": 9,
+   "ends": "needs_you",
+   "why": "is empty"
+  },
+  {
+   "sheet": "Hours",
+   "row": 2,
+   "ends": "imported",
+   "values": {
+    "worker": "Gareth Pugh",
+    "seconds": 14400,
+    "job": "43"
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 3,
+   "ends": "needs_you",
+   "why": "second visit"
+  },
+  {
+   "sheet": "Hours",
+   "row": 4,
+   "ends": "needs_you",
+   "why": "there is no job 42, only 0042"
+  },
+  {
+   "sheet": "Hours",
+   "row": 5,
+   "ends": "needs_you",
+   "why": "there is no job 99"
+  },
+  {
+   "sheet": "Hours",
+   "row": 6,
+   "ends": "needs_you",
+   "why": "waits for job 44"
+  },
+  {
+   "sheet": "Hours",
+   "row": 7,
+   "ends": "imported",
+   "values": {
+    "worker": "Gareth Pugh",
+    "seconds": 7200,
+    "job": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 8,
+   "ends": "needs_you",
+   "why": "could be Gareth Pugh"
+  }
+ ],
+ "listed": [],
+ "money": {}
+}

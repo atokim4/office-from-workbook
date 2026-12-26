@@ -1,0 +1,613 @@
+{
+ "rows": [
+  {
+   "sheet": "Estimates",
+   "row": 5,
+   "table": "quotes",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "E-040",
+    "customer": "Tamsin Orde",
+    "title": "Lay 40 sqm turf",
+    "net": 80000,
+    "vat": 16000,
+    "gross": 96000,
+    "status": "accepted",
+    "quoted_on": "2025-04-03"
+   }
+  },
+  {
+   "sheet": "Estimates",
+   "row": 6,
+   "table": "quotes",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "E-041",
+    "customer": "Bramblegate Care Home",
+    "title": "Raised beds x 6",
+    "net": 145000,
+    "vat": 29000,
+    "gross": 174000,
+    "status": "accepted",
+    "quoted_on": "2025-04-11"
+   }
+  },
+  {
+   "sheet": "Estimates",
+   "row": 7,
+   "table": "quotes",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "E-042",
+    "customer": "Mr & Mrs Pellew",
+    "title": "Hedge removal",
+    "net": 37500,
+    "vat": 7500,
+    "gross": 45000,
+    "status": "declined",
+    "notes": "Too dear they said",
+    "quoted_on": "2025-04-28"
+   }
+  },
+  {
+   "sheet": "Estimates",
+   "row": 8,
+   "table": "quotes",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "E-043",
+    "customer": "Foxholt Golf Club",
+    "title": "Drainage to 9th green",
+    "status": "accepted",
+    "quoted_on": "2025-05-06",
+    "net": 620000,
+    "vat": 124000,
+    "gross": 744000
+   }
+  },
+  {
+   "sheet": "Estimates",
+   "row": 9,
+   "table": "quotes",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Estimates",
+   "row": 10,
+   "table": "quotes",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "E-045",
+    "customer": "Quarrystone Brewery",
+    "title": "Beer garden planting",
+    "net": 231050,
+    "vat": 46210,
+    "gross": 277260,
+    "status": "accepted",
+    "quoted_on": "2025-06-02"
+   }
+  },
+  {
+   "sheet": "Estimates",
+   "row": 11,
+   "table": "quotes",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "E-046",
+    "customer": "Agnes Whitlow",
+    "title": "Fell dead cherry tree",
+    "net": 26000,
+    "vat": 5200,
+    "gross": 31200,
+    "status": "declined",
+    "quoted_on": "2025-06-17"
+   }
+  },
+  {
+   "sheet": "Estimates",
+   "row": 12,
+   "table": "quotes",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "E-047",
+    "customer": "Bramblegate Care Home",
+    "title": "Resin path",
+    "net": 390000,
+    "vat": 78000,
+    "gross": 468000,
+    "status": "declined",
+    "quoted_on": "2025-07-07"
+   }
+  },
+  {
+   "sheet": "Estimates",
+   "row": 13,
+   "table": "quotes",
+   "ends": "merged",
+   "clean": false,
+   "into": "Estimates row 12"
+  },
+  {
+   "sheet": "Estimates",
+   "row": 14,
+   "table": "quotes",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "E-048",
+    "customer": "St Oda's Chapel",
+    "title": "Yearly churchyard mowing",
+    "net": 120000,
+    "vat": 24000,
+    "gross": 144000,
+    "status": "accepted",
+    "quoted_on": "2025-08-01"
+   }
+  },
+  {
+   "sheet": "Estimates",
+   "row": 15,
+   "table": "quotes",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Estimates",
+   "row": 16,
+   "table": "quotes",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Estimates",
+   "row": 17,
+   "table": "quotes",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Estimates",
+   "row": 18,
+   "table": "quotes",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "E-051",
+    "customer": "Quarrystone Brewery",
+    "title": "Pergola",
+    "net": 177500,
+    "vat": 35500,
+    "gross": 213000,
+    "status": "sent",
+    "quoted_on": "2025-10-05"
+   }
+  },
+  {
+   "sheet": "Estimates",
+   "row": 19,
+   "table": "quotes",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Estimates",
+   "row": 20,
+   "table": "quotes",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "E-053",
+    "customer": "Tamsin Orde",
+    "title": "Replace gate",
+    "net": 31000,
+    "vat": 6200,
+    "gross": 37200,
+    "status": "draft",
+    "quoted_on": "2026-01-20"
+   }
+  },
+  {
+   "sheet": "Estimates",
+   "row": 21,
+   "table": "quotes",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "E-054",
+    "customer": "St Oda's Chapel",
+    "title": "Yew hedge trim",
+    "net": 22000,
+    "vat": 4400,
+    "gross": 26400,
+    "status": "accepted",
+    "quoted_on": "2026-02-08"
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 2,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "GL-1",
+    "customer": "Tamsin Orde",
+    "title": "Turfing",
+    "site": "8 Larch Close",
+    "starts_on": "2025-04-22",
+    "ends_on": "2025-04-23",
+    "status": "invoiced",
+    "worker": "Rhodri Vance",
+    "price": 80000
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 3,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "GL-2",
+    "customer": "Bramblegate Care Home",
+    "title": "Raised beds",
+    "site": "Bramblegate, Mere Road",
+    "starts_on": "2025-05-12",
+    "ends_on": "2025-05-15",
+    "status": "invoiced",
+    "worker": "Sunniva Lund",
+    "price": 145000
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 4,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "GL-3",
+    "customer": "Foxholt Golf Club",
+    "title": "9th green drainage",
+    "site": "Foxholt Lane",
+    "starts_on": "2025-06-02",
+    "ends_on": "2025-06-20",
+    "status": "invoiced",
+    "worker": "Rhodri Vance",
+    "price": 620000
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 5,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "GL-4",
+    "customer": "Quarrystone Brewery",
+    "title": "Beer garden",
+    "site": "The Maltings",
+    "starts_on": "2025-07-14",
+    "ends_on": "2025-07-18",
+    "status": "done",
+    "worker": "Sunniva Lund",
+    "price": 231050
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 6,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "GL-5",
+    "title": "Mowing round",
+    "site": "Chapel Hill",
+    "starts_on": "2025-08-11",
+    "status": "in progress",
+    "worker": "Rhodri Vance",
+    "price": 120000,
+    "customer": "St Oda's Chapel"
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 7,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "GL-6",
+    "customer": "Agnes Whitlow",
+    "title": "Stump grinding",
+    "site": "2 Tannery Row",
+    "starts_on": "2025-09-03",
+    "ends_on": "2025-09-03",
+    "status": "done",
+    "worker": "Rhodri Vance",
+    "price": 14000
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 8,
+   "table": "jobs",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Jobs",
+   "row": 9,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "GL-8",
+    "customer": "Pinder & Lowe Architects",
+    "title": "Roof terrace planters",
+    "site": "5 Canal Wharf",
+    "starts_on": "2026-01-26",
+    "status": "booked",
+    "worker": "Sunniva Lund",
+    "price": 198000
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 10,
+   "table": "jobs",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Jobs",
+   "row": 11,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "GL-10",
+    "customer": "St Oda's Chapel",
+    "title": "Yew hedge",
+    "site": "Chapel Hill",
+    "starts_on": "2026-03-02",
+    "status": "booked",
+    "worker": "Rhodri Vance",
+    "price": 22000
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 12,
+   "table": "jobs",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Regulars",
+   "row": 2,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Agnes Whitlow",
+    "mobile": "07700900231",
+    "address": "2 Tannery Row",
+    "postcode": "ZZ8 1CA"
+   }
+  },
+  {
+   "sheet": "Regulars",
+   "row": 3,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "St Oda's Chapel",
+    "mobile": "07700900232",
+    "address": "Chapel Hill",
+    "postcode": "ZZ8 1CB"
+   }
+  },
+  {
+   "sheet": "Regulars",
+   "row": 4,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Foxholt Golf Club",
+    "mobile": "07700900233",
+    "address": "Foxholt Lane",
+    "postcode": "ZZ8 1CC"
+   }
+  },
+  {
+   "sheet": "Hours 2025",
+   "row": 2,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2025-04-22",
+    "worker": "Rhodri Vance",
+    "seconds": 28800,
+    "job": "GL-1",
+    "notes": "Lifting old lawn"
+   }
+  },
+  {
+   "sheet": "Hours 2025",
+   "row": 3,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2025-04-23",
+    "worker": "Rhodri Vance",
+    "seconds": 27000,
+    "job": "GL-1"
+   }
+  },
+  {
+   "sheet": "Hours 2025",
+   "row": 4,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2025-05-12",
+    "worker": "Sunniva Lund",
+    "seconds": 28800,
+    "job": "GL-2",
+    "notes": "Sleepers"
+   }
+  },
+  {
+   "sheet": "Hours 2025",
+   "row": 5,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2025-05-13",
+    "worker": "Sunniva Lund",
+    "seconds": 28800,
+    "job": "GL-2"
+   }
+  },
+  {
+   "sheet": "Hours 2025",
+   "row": 6,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2025-05-14",
+    "worker": "Sunniva Lund",
+    "seconds": 21600,
+    "job": "GL-2",
+    "notes": "Rain stopped play"
+   }
+  },
+  {
+   "sheet": "Hours 2025",
+   "row": 7,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2025-06-02",
+    "worker": "Rhodri Vance",
+    "seconds": 32400,
+    "job": "GL-3"
+   }
+  },
+  {
+   "sheet": "Hours 2025",
+   "row": 8,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2025-06-03",
+    "worker": "Rhodri Vance",
+    "job": "GL-3",
+    "notes": "Digger",
+    "seconds": 27000
+   }
+  },
+  {
+   "sheet": "Hours 2025",
+   "row": 9,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2025-07-14",
+    "worker": "Sunniva Lund",
+    "job": "GL-4",
+    "seconds": 27000
+   }
+  },
+  {
+   "sheet": "Hours 2025",
+   "row": 10,
+   "table": "hours",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Hours 2025",
+   "row": 11,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2025-08-11",
+    "worker": "Rhodri Vance",
+    "seconds": 14400,
+    "job": "GL-5"
+   }
+  },
+  {
+   "sheet": "Hours 2025",
+   "row": 12,
+   "table": "hours",
+   "ends": "needs_you",
+   "clean": false
+  }
+ ],
+ "listed": [
+  {
+   "sheet": "Estimates",
+   "text": "GREENLOFT GARDENS"
+  },
+  {
+   "sheet": "Estimates",
+   "text": "Estimates given, latest at the bottom"
+  },
+  {
+   "sheet": "Estimates",
+   "text": "Totals:"
+  },
+  {
+   "sheet": "Estimates",
+   "text": "NB: prices hold for 30 days"
+  },
+  {
+   "sheet": "Jobs",
+   "text": "Skip hired"
+  },
+  {
+   "sheet": "Plant prices",
+   "text": "Item"
+  },
+  {
+   "sheet": "Plant prices",
+   "text": "Lavender Hidcote"
+  },
+  {
+   "sheet": "Plant prices",
+   "text": "Box ball 30cm"
+  },
+  {
+   "sheet": "Plant prices",
+   "text": "Silver birch"
+  },
+  {
+   "sheet": "Hours 2025",
+   "text": "Total hours"
+  }
+ ]
+}

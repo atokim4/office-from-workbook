@@ -1,0 +1,577 @@
+{
+ "rows": [
+  {
+   "sheet": "Call-outs",
+   "row": 3,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "K700",
+    "customer": "Beacon Student Lets",
+    "title": "Change 5 cylinders",
+    "site": "22 Beacon Street",
+    "worker": "Ola Finnis",
+    "price": 28500,
+    "status": "done",
+    "starts_on": "2026-01-14"
+   }
+  },
+  {
+   "sheet": "Call-outs",
+   "row": 4,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "K701",
+    "customer": "Mr S Yardley",
+    "title": "Locked out",
+    "site": "3 Elm Close",
+    "worker": "Ola Finnis",
+    "price": 7500,
+    "status": "done",
+    "starts_on": "2026-01-16"
+   }
+  },
+  {
+   "sheet": "Call-outs",
+   "row": 5,
+   "table": "jobs",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Call-outs",
+   "row": 6,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "K703",
+    "customer": "Vantage Gym",
+    "title": "Digital keypad",
+    "site": "Retail Park",
+    "worker": "Bastian Roe",
+    "price": 33000,
+    "status": "done",
+    "starts_on": "2026-02-02"
+   }
+  },
+  {
+   "sheet": "Call-outs",
+   "row": 7,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "K704",
+    "customer": "Beacon Student Lets",
+    "title": "Window locks",
+    "site": "24 Beacon Street",
+    "worker": "Ola Finnis",
+    "price": 19800,
+    "status": "invoiced",
+    "starts_on": "2026-02-19"
+   }
+  },
+  {
+   "sheet": "Call-outs",
+   "row": 8,
+   "table": "jobs",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Call-outs",
+   "row": 9,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "K706",
+    "customer": "Iverley Pharmacy",
+    "title": "Safe opening",
+    "site": "11 Parade",
+    "worker": "Bastian Roe",
+    "price": 41000,
+    "status": "invoiced",
+    "starts_on": "2026-02-24"
+   }
+  },
+  {
+   "sheet": "Call-outs",
+   "row": 10,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "K707",
+    "customer": "Mr S Yardley",
+    "title": "Fit five lever deadlock",
+    "site": "3 Elm Close",
+    "worker": "Ola Finnis",
+    "price": 12000,
+    "status": "done",
+    "starts_on": "2026-02-26"
+   }
+  },
+  {
+   "sheet": "Call-outs",
+   "row": 11,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "K708",
+    "customer": "Vantage Gym",
+    "title": "Locker master key",
+    "site": "Retail Park",
+    "worker": "Bastian Roe",
+    "price": 9000,
+    "status": "in progress",
+    "starts_on": "2026-03-13"
+   }
+  },
+  {
+   "sheet": "Call-outs",
+   "row": 12,
+   "table": "jobs",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Call-outs",
+   "row": 13,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "K710",
+    "customer": "Copperfield Library",
+    "title": "Display case locks",
+    "site": "Civic Square",
+    "worker": "Ola Finnis",
+    "price": 26000,
+    "status": "booked",
+    "starts_on": "2026-03-17"
+   }
+  },
+  {
+   "sheet": "Call-outs",
+   "row": 14,
+   "table": "jobs",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Call-outs",
+   "row": 15,
+   "table": "jobs",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Call-outs",
+   "row": 16,
+   "table": "jobs",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Call-outs",
+   "row": 17,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "K714",
+    "customer": "Beacon Student Lets",
+    "title": "Fire door latch",
+    "site": "26 Beacon Street",
+    "worker": "Bastian Roe",
+    "price": 11500,
+    "status": "booked",
+    "starts_on": "2026-03-23"
+   }
+  },
+  {
+   "sheet": "Time",
+   "row": 3,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2026-01-14",
+    "worker": "Ola Finnis",
+    "job": "K700",
+    "seconds": 12600
+   }
+  },
+  {
+   "sheet": "Time",
+   "row": 4,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2026-01-15",
+    "worker": "Bastian Roe",
+    "seconds": 28800,
+    "notes": "Van stock take"
+   }
+  },
+  {
+   "sheet": "Time",
+   "row": 5,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2026-01-16",
+    "worker": "Ola Finnis",
+    "job": "K701",
+    "seconds": 4500
+   }
+  },
+  {
+   "sheet": "Time",
+   "row": 6,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2026-01-19",
+    "worker": "Bastian Roe",
+    "notes": "Trade show",
+    "seconds": 27000
+   }
+  },
+  {
+   "sheet": "Time",
+   "row": 10,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2026-02-02",
+    "worker": "Bastian Roe",
+    "job": "K703",
+    "seconds": 14400
+   }
+  },
+  {
+   "sheet": "Time",
+   "row": 11,
+   "table": "hours",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Time",
+   "row": 12,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2026-02-19",
+    "worker": "Ola Finnis",
+    "job": "K704",
+    "seconds": 10800
+   }
+  },
+  {
+   "sheet": "Time",
+   "row": 13,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2026-02-24",
+    "worker": "Bastian Roe",
+    "seconds": 19800,
+    "notes": "Drilled twice",
+    "job": "K706"
+   }
+  },
+  {
+   "sheet": "Time",
+   "row": 14,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2026-02-26",
+    "worker": "Ola Finnis",
+    "job": "K707",
+    "seconds": 7200
+   }
+  },
+  {
+   "sheet": "Time",
+   "row": 15,
+   "table": "hours",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Time",
+   "row": 16,
+   "table": "hours",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Locksmiths",
+   "row": 2,
+   "table": "staff",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Ola Finnis",
+    "role": "Owner",
+    "mobile": "07700900291"
+   }
+  },
+  {
+   "sheet": "Locksmiths",
+   "row": 3,
+   "table": "staff",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Bastian Roe",
+    "role": "Locksmith",
+    "mobile": "07700900292"
+   }
+  },
+  {
+   "sheet": "Quotations",
+   "row": 2,
+   "table": "quotes",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "Q-15",
+    "customer": "Vantage Gym",
+    "quoted_on": "2026-01-21",
+    "title": "Digital keypad",
+    "net": 33000,
+    "status": "accepted"
+   }
+  },
+  {
+   "sheet": "Quotations",
+   "row": 3,
+   "table": "quotes",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "Q-16",
+    "customer": "Iverley Pharmacy",
+    "quoted_on": "2026-02-13",
+    "title": "New safe, bolted down",
+    "net": 129000,
+    "status": "sent"
+   }
+  },
+  {
+   "sheet": "Quotations",
+   "row": 4,
+   "table": "quotes",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Quotations",
+   "row": 5,
+   "table": "quotes",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "Q-18",
+    "customer": "Copperfield Library",
+    "quoted_on": "2026-02-18",
+    "title": "Access cards, staff door",
+    "status": "draft",
+    "net": 215050
+   }
+  },
+  {
+   "sheet": "Quotations",
+   "row": 6,
+   "table": "quotes",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Quotations",
+   "row": 7,
+   "table": "quotes",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "Q-20",
+    "customer": "Harbour Lights Guest House",
+    "quoted_on": "2026-03-04",
+    "title": "Twelve room locks",
+    "net": 168000,
+    "status": "declined"
+   }
+  },
+  {
+   "sheet": "Quotations",
+   "row": 8,
+   "table": "quotes",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "People",
+   "row": 3,
+   "table": "customers",
+   "ends": "imported",
+   "clean": false,
+   "values": {
+    "name": "Beacon Student Lets",
+    "contact": "Tove Lind",
+    "phone": "01632960701",
+    "address": "22 Beacon Street",
+    "postcode": "ZZ13 1GA",
+    "email": "tove@beaconlets.example"
+   }
+  },
+  {
+   "sheet": "People",
+   "row": 4,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Mr S Yardley",
+    "mobile": "07700900271",
+    "address": "3 Elm Close",
+    "postcode": "ZZ13 1GB"
+   }
+  },
+  {
+   "sheet": "People",
+   "row": 5,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Copperfield Library",
+    "contact": "Front desk",
+    "phone": "01632960703",
+    "email": "desk@copperfield.example",
+    "address": "Civic Square",
+    "postcode": "ZZ13 1GC"
+   }
+  },
+  {
+   "sheet": "People",
+   "row": 6,
+   "table": "customers",
+   "ends": "imported",
+   "clean": false,
+   "values": {
+    "name": "Vantage Gym",
+    "contact": "Rico",
+    "email": "rico@vantage.example",
+    "address": "Retail Park",
+    "postcode": "ZZ13 1GD",
+    "notes": "Opens at six",
+    "phone": "01632960704"
+   }
+  },
+  {
+   "sheet": "People",
+   "row": 7,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Mrs P Lomax",
+    "mobile": "07700900275",
+    "address": "8 Mill Lane",
+    "postcode": "ZZ13 1GE"
+   }
+  },
+  {
+   "sheet": "People",
+   "row": 8,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Iverley Pharmacy",
+    "contact": "Mr Sen",
+    "phone": "01632960706",
+    "email": "sen@iverley.example",
+    "address": "11 Parade",
+    "postcode": "ZZ13 1GF"
+   }
+  },
+  {
+   "sheet": "People",
+   "row": 9,
+   "table": "customers",
+   "ends": "merged",
+   "clean": false,
+   "into": "People row 3"
+  },
+  {
+   "sheet": "People",
+   "row": 10,
+   "table": "customers",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "People",
+   "row": 11,
+   "table": "customers",
+   "ends": "needs_you",
+   "clean": false
+  }
+ ],
+ "listed": [
+  {
+   "sheet": "Call-outs",
+   "text": "Keyward Locks: call-out log"
+  },
+  {
+   "sheet": "Call-outs",
+   "text": "Printed for the accountant"
+  },
+  {
+   "sheet": "Call-outs",
+   "text": "Ref no"
+  },
+  {
+   "sheet": "Time",
+   "text": "January 2026"
+  },
+  {
+   "sheet": "Time",
+   "text": "Sub total"
+  },
+  {
+   "sheet": "Time",
+   "text": "Second month starts here"
+  },
+  {
+   "sheet": "Time",
+   "text": "Sub total"
+  },
+  {
+   "sheet": "Quotations",
+   "text": "Won by"
+  },
+  {
+   "sheet": "People",
+   "text": "How to reach them"
+  }
+ ]
+}

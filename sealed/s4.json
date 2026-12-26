@@ -1,0 +1,564 @@
+{
+ "rows": [
+  {
+   "sheet": "Office",
+   "row": 4,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Tidewell Offices",
+    "phone": "01632960401",
+    "email": "facilities@tidewell.example",
+    "address": "1 Tidewell Square",
+    "postcode": "ZZ9 1DA"
+   }
+  },
+  {
+   "sheet": "Office",
+   "row": 5,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Bluebird Nursery School",
+    "phone": "01632960402",
+    "email": "hello@bluebird.example",
+    "address": "Coppice Road",
+    "postcode": "ZZ9 1DB"
+   }
+  },
+  {
+   "sheet": "Office",
+   "row": 6,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Flat 1 Juniper House",
+    "phone": "01632960403",
+    "address": "Juniper House",
+    "postcode": "ZZ9 1DC"
+   }
+  },
+  {
+   "sheet": "Office",
+   "row": 7,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Flat 2 Juniper House",
+    "phone": "01632960404",
+    "address": "Juniper House",
+    "postcode": "ZZ9 1DC"
+   }
+  },
+  {
+   "sheet": "Office",
+   "row": 8,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Marchetti Shoes",
+    "phone": "01632960405",
+    "email": "shop@marchetti.example",
+    "address": "88 High Street",
+    "postcode": "ZZ9 1DD"
+   }
+  },
+  {
+   "sheet": "Office",
+   "row": 9,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Dr Lena Voss",
+    "phone": "01632960406",
+    "email": "lvoss@mail.example",
+    "address": "The Gables",
+    "postcode": "ZZ9 1DE"
+   }
+  },
+  {
+   "sheet": "Office",
+   "row": 10,
+   "table": "customers",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Office",
+   "row": 11,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Priory Gate Hotel",
+    "phone": "01632960407",
+    "email": "reception@priorygate.example",
+    "address": "Priory Gate",
+    "postcode": "ZZ9 1DF"
+   }
+  },
+  {
+   "sheet": "Office",
+   "row": 12,
+   "table": "customers",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Office",
+   "row": 13,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Ropery Studios",
+    "phone": "01632960409",
+    "email": "studio@ropery.example",
+    "address": "The Ropery",
+    "postcode": "ZZ9 1DH"
+   }
+  },
+  {
+   "sheet": "Office",
+   "row": 4,
+   "table": "staff",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Asha Brook",
+    "role": "Supervisor",
+    "rate": 1850,
+    "mobile": "07700900241"
+   }
+  },
+  {
+   "sheet": "Office",
+   "row": 5,
+   "table": "staff",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Denzil Croft",
+    "role": "Cleaner",
+    "rate": 1325,
+    "mobile": "07700900242"
+   }
+  },
+  {
+   "sheet": "Office",
+   "row": 6,
+   "table": "staff",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Mila Hartog",
+    "role": "Cleaner",
+    "rate": 1325,
+    "mobile": "07700900243"
+   }
+  },
+  {
+   "sheet": "Office",
+   "row": 7,
+   "table": "staff",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Jonty Speight",
+    "role": "Rope access",
+    "mobile": "07700900244",
+    "rate": 2200
+   }
+  },
+  {
+   "sheet": "Office",
+   "row": 8,
+   "table": "staff",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Office",
+   "row": 9,
+   "table": "staff",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Week sheets",
+   "row": 2,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2026-01-05",
+    "seconds": 27000,
+    "worker": "Asha Brook"
+   }
+  },
+  {
+   "sheet": "Week sheets",
+   "row": 3,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2026-01-06",
+    "seconds": 27000,
+    "worker": "Asha Brook"
+   }
+  },
+  {
+   "sheet": "Week sheets",
+   "row": 4,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2026-01-07",
+    "seconds": 14400,
+    "notes": "Dentist pm",
+    "worker": "Asha Brook"
+   }
+  },
+  {
+   "sheet": "Week sheets",
+   "row": 5,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2026-01-08",
+    "seconds": 28800,
+    "worker": "Asha Brook"
+   }
+  },
+  {
+   "sheet": "Week sheets",
+   "row": 6,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2026-01-05",
+    "seconds": 28800,
+    "worker": "Denzil Croft"
+   }
+  },
+  {
+   "sheet": "Week sheets",
+   "row": 7,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2026-01-06",
+    "seconds": 29700,
+    "notes": "Tidewell lobby",
+    "worker": "Denzil Croft"
+   }
+  },
+  {
+   "sheet": "Week sheets",
+   "row": 8,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2026-01-07",
+    "seconds": 27900,
+    "worker": "Denzil Croft"
+   }
+  },
+  {
+   "sheet": "Week sheets",
+   "row": 9,
+   "table": "hours",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Week sheets",
+   "row": 10,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worker": "Jonty Speight",
+    "worked_on": "2026-01-06",
+    "notes": "Abseil, hotel tower",
+    "seconds": 27000
+   }
+  },
+  {
+   "sheet": "Week sheets",
+   "row": 11,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worker": "Jonty Speight",
+    "worked_on": "2026-01-07",
+    "seconds": 21600
+   }
+  },
+  {
+   "sheet": "Week sheets",
+   "row": 12,
+   "table": "hours",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Week sheets",
+   "row": 13,
+   "table": "hours",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Week sheets",
+   "row": 14,
+   "table": "hours",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Week sheets",
+   "row": 15,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worker": "Asha Brook",
+    "seconds": 25200,
+    "worked_on": "2026-01-12"
+   }
+  },
+  {
+   "sheet": "Week sheets",
+   "row": 16,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worker": "Denzil Croft",
+    "seconds": 25200,
+    "worked_on": "2026-01-12"
+   }
+  },
+  {
+   "sheet": "Bills",
+   "row": 3,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "W-210",
+    "issued_on": "2025-11-03",
+    "due_on": "2025-12-03",
+    "customer": "Tidewell Offices",
+    "net": 34000,
+    "vat": 6800,
+    "paid_on": "2025-11-28"
+   }
+  },
+  {
+   "sheet": "Bills",
+   "row": 4,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "W-211",
+    "issued_on": "2025-11-03",
+    "due_on": "2025-12-03",
+    "customer": "Bluebird Nursery School",
+    "net": 6500,
+    "vat": 1300,
+    "paid_on": "2025-11-10"
+   }
+  },
+  {
+   "sheet": "Bills",
+   "row": 5,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "W-212",
+    "issued_on": "2025-11-17",
+    "due_on": "2025-12-17",
+    "customer": "Flat 1 Juniper House",
+    "net": 2500,
+    "vat": 500,
+    "paid_on": "2025-11-19"
+   }
+  },
+  {
+   "sheet": "Bills",
+   "row": 6,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "W-213",
+    "issued_on": "2025-11-17",
+    "due_on": "2025-12-17",
+    "customer": "Flat 2 Juniper House",
+    "net": 2500,
+    "vat": 500
+   }
+  },
+  {
+   "sheet": "Bills",
+   "row": 7,
+   "table": "invoices",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Bills",
+   "row": 8,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "W-215",
+    "issued_on": "2025-12-01",
+    "due_on": "2025-12-31",
+    "customer": "Priory Gate Hotel",
+    "net": 125000,
+    "vat": 25000,
+    "paid_on": "2025-12-23"
+   }
+  },
+  {
+   "sheet": "Bills",
+   "row": 9,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "W-216",
+    "due_on": "2026-01-29",
+    "customer": "Marchetti Shoes",
+    "net": 4500,
+    "vat": 900,
+    "issued_on": "2025-12-30"
+   }
+  },
+  {
+   "sheet": "Bills",
+   "row": 10,
+   "table": "invoices",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Bills",
+   "row": 11,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "W-218",
+    "issued_on": "2026-01-15",
+    "due_on": "2026-02-14",
+    "customer": "Ropery Studios",
+    "net": 21000,
+    "vat": 4200
+   }
+  },
+  {
+   "sheet": "Bills",
+   "row": 12,
+   "table": "invoices",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Bills",
+   "row": 13,
+   "table": "invoices",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Bills",
+   "row": 14,
+   "table": "invoices",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Bills",
+   "row": 15,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "W-222",
+    "issued_on": "2026-01-26",
+    "due_on": "2026-02-25",
+    "customer": "Tidewell Offices",
+    "net": 34000,
+    "vat": 6800,
+    "paid_on": "2026-02-20"
+   }
+  },
+  {
+   "sheet": "old round",
+   "row": 2,
+   "table": "customers",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "old round",
+   "row": 3,
+   "table": "customers",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "old round",
+   "row": 4,
+   "table": "customers",
+   "ends": "needs_you",
+   "clean": false
+  }
+ ],
+ "listed": [
+  {
+   "sheet": "Office",
+   "text": "Clearpane Window Cleaning - who's who"
+  },
+  {
+   "sheet": "Office",
+   "text": "Gate code"
+  },
+  {
+   "sheet": "Week sheets",
+   "text": "Total for January"
+  },
+  {
+   "sheet": "Week sheets",
+   "text": "* half hours only from February"
+  },
+  {
+   "sheet": "Bills",
+   "text": "Total ex"
+  },
+  {
+   "sheet": "Bills",
+   "text": "TOTAL"
+  }
+ ]
+}

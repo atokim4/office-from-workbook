@@ -1,0 +1,724 @@
+{
+ "rows": [
+  {
+   "sheet": "SALES",
+   "row": 5,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "1201",
+    "customer": "Larksfoot Hotel",
+    "job": "D-31",
+    "net": 180000,
+    "vat": 36000,
+    "gross": 216000,
+    "status": "paid",
+    "issued_on": "2025-08-04"
+   }
+  },
+  {
+   "sheet": "SALES",
+   "row": 6,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "1202",
+    "customer": "Mr Emrys Vane",
+    "job": "D-32",
+    "net": 64000,
+    "vat": 12800,
+    "gross": 76800,
+    "status": "paid",
+    "issued_on": "2025-08-11"
+   }
+  },
+  {
+   "sheet": "SALES",
+   "row": 7,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "1203",
+    "customer": "Oriel Court Flats",
+    "job": "D-33",
+    "net": 295000,
+    "vat": 59000,
+    "gross": 354000,
+    "status": "paid",
+    "issued_on": "2025-09-01"
+   }
+  },
+  {
+   "sheet": "SALES",
+   "row": 8,
+   "table": "invoices",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "SALES",
+   "row": 9,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "1205",
+    "customer": "Teasel Tea Rooms",
+    "job": "D-34",
+    "net": 41550,
+    "vat": 8310,
+    "gross": 49860,
+    "status": "paid",
+    "issued_on": "2025-09-22"
+   }
+  },
+  {
+   "sheet": "SALES",
+   "row": 10,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "1206",
+    "customer": "Larksfoot Hotel",
+    "job": "D-35",
+    "status": "unpaid",
+    "notes": "Chase Marie",
+    "issued_on": "2025-10-06",
+    "net": 112500,
+    "vat": 22500,
+    "gross": 135000
+   }
+  },
+  {
+   "sheet": "SALES",
+   "row": 11,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "1207",
+    "customer": "Wendle Community Hall",
+    "job": "D-36",
+    "net": 78000,
+    "vat": 15600,
+    "gross": 93600,
+    "status": "paid",
+    "issued_on": "2025-10-20"
+   }
+  },
+  {
+   "sheet": "SALES",
+   "row": 12,
+   "table": "invoices",
+   "ends": "merged",
+   "clean": false,
+   "into": "SALES row 11"
+  },
+  {
+   "sheet": "SALES",
+   "row": 13,
+   "table": "invoices",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "SALES",
+   "row": 14,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "1209",
+    "customer": "Dr Farida Moss",
+    "job": "D-37",
+    "net": 56000,
+    "vat": 11200,
+    "gross": 67200,
+    "status": "paid",
+    "issued_on": "2025-11-10"
+   }
+  },
+  {
+   "sheet": "SALES",
+   "row": 15,
+   "table": "invoices",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "SALES",
+   "row": 16,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "1211",
+    "customer": "Larksfoot Hotel",
+    "job": "D-38",
+    "net": 224000,
+    "vat": 44800,
+    "gross": 268800,
+    "status": "unpaid",
+    "issued_on": "2026-01-12"
+   }
+  },
+  {
+   "sheet": "SALES",
+   "row": 17,
+   "table": "invoices",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "SALES",
+   "row": 18,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "1213",
+    "customer": "Wendle Community Hall",
+    "net": 4500,
+    "vat": 900,
+    "gross": 5400,
+    "status": "unpaid",
+    "issued_on": "2026-02-02"
+   }
+  },
+  {
+   "sheet": "Diary",
+   "row": 2,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "D-31",
+    "customer": "Larksfoot Hotel",
+    "starts_on": "2025-07-21",
+    "ends_on": "2025-08-01",
+    "title": "Ballroom ceiling",
+    "status": "invoiced",
+    "worker": "Joan Fennimore",
+    "price": 180000
+   }
+  },
+  {
+   "sheet": "Diary",
+   "row": 3,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "D-32",
+    "customer": "Mr Emrys Vane",
+    "starts_on": "2025-08-04",
+    "ends_on": "2025-08-07",
+    "title": "Hall, stairs and landing",
+    "status": "invoiced",
+    "worker": "Piotr Zawada",
+    "price": 64000
+   }
+  },
+  {
+   "sheet": "Diary",
+   "row": 4,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "D-33",
+    "customer": "Oriel Court Flats",
+    "starts_on": "2025-08-11",
+    "ends_on": "2025-08-29",
+    "title": "Outside railings and doors",
+    "status": "invoiced",
+    "worker": "Piotr Zawada",
+    "price": 295000
+   }
+  },
+  {
+   "sheet": "Diary",
+   "row": 5,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "D-34",
+    "customer": "Teasel Tea Rooms",
+    "starts_on": "2025-09-15",
+    "ends_on": "2025-09-17",
+    "title": "Wallpaper, front room",
+    "status": "invoiced",
+    "worker": "Joan Fennimore",
+    "price": 41550
+   }
+  },
+  {
+   "sheet": "Diary",
+   "row": 6,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "D-35",
+    "customer": "Larksfoot Hotel",
+    "starts_on": "2025-09-24",
+    "ends_on": "2025-10-01",
+    "title": "Rooms 12 to 15",
+    "status": "invoiced",
+    "worker": "Piotr Zawada",
+    "price": 112500
+   }
+  },
+  {
+   "sheet": "Diary",
+   "row": 7,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "D-36",
+    "customer": "Wendle Community Hall",
+    "starts_on": "2025-10-13",
+    "ends_on": "2025-10-16",
+    "title": "Kitchen and toilets",
+    "status": "invoiced",
+    "worker": "Joan Fennimore",
+    "price": 78000
+   }
+  },
+  {
+   "sheet": "Diary",
+   "row": 8,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "D-37",
+    "customer": "Dr Farida Moss",
+    "starts_on": "2025-10-27",
+    "ends_on": "2025-10-30",
+    "title": "Consulting room",
+    "status": "invoiced",
+    "worker": "Piotr Zawada",
+    "price": 56000
+   }
+  },
+  {
+   "sheet": "Diary",
+   "row": 9,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "D-38",
+    "customer": "Larksfoot Hotel",
+    "starts_on": "2025-12-01",
+    "ends_on": "2025-12-19",
+    "title": "Corridors",
+    "status": "invoiced",
+    "worker": "Piotr Zawada",
+    "price": 224000
+   }
+  },
+  {
+   "sheet": "Diary",
+   "row": 10,
+   "table": "jobs",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Diary",
+   "row": 11,
+   "table": "jobs",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Diary",
+   "row": 12,
+   "table": "jobs",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Diary",
+   "row": 13,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "D-42",
+    "customer": "Tern Island Boatyard",
+    "starts_on": "2026-03-02",
+    "title": "Varnish office floor",
+    "status": "booked",
+    "worker": "Piotr Zawada",
+    "price": 35000
+   }
+  },
+  {
+   "sheet": "Diary",
+   "row": 14,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "D-43",
+    "customer": "Teasel Tea Rooms",
+    "starts_on": "2026-03-16",
+    "title": "Shop sign",
+    "status": "booked",
+    "worker": "Joan Fennimore",
+    "price": 12500
+   }
+  },
+  {
+   "sheet": "Team",
+   "row": 2,
+   "table": "staff",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Joan Fennimore",
+    "role": "Decorator",
+    "rate": 3200,
+    "phone": "01632960801",
+    "email": "joan@fennimore.example"
+   }
+  },
+  {
+   "sheet": "Team",
+   "row": 3,
+   "table": "staff",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Piotr Zawada",
+    "role": "Decorator",
+    "rate": 2150,
+    "phone": "01632960802",
+    "email": "piotr@fennimore.example"
+   }
+  },
+  {
+   "sheet": "Team",
+   "row": 4,
+   "table": "staff",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Skye Rennick",
+    "role": "Trainee",
+    "rate": 1260,
+    "phone": "01632960803"
+   }
+  },
+  {
+   "sheet": "Team",
+   "row": 5,
+   "table": "staff",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Hrs",
+   "row": 2,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worker": "Piotr Zawada",
+    "worked_on": "2025-08-04",
+    "seconds": 28800,
+    "job": "D-32",
+    "notes": "Sanding"
+   }
+  },
+  {
+   "sheet": "Hrs",
+   "row": 3,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worker": "Piotr Zawada",
+    "worked_on": "2025-08-05",
+    "seconds": 28800,
+    "job": "D-32",
+    "notes": "Undercoat"
+   }
+  },
+  {
+   "sheet": "Hrs",
+   "row": 4,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worker": "Piotr Zawada",
+    "worked_on": "2025-08-06",
+    "seconds": 27000,
+    "job": "D-32",
+    "notes": "Top coat"
+   }
+  },
+  {
+   "sheet": "Hrs",
+   "row": 5,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worker": "Skye Rennick",
+    "worked_on": "2025-08-05",
+    "seconds": 21600,
+    "job": "D-32",
+    "notes": "Masking up"
+   }
+  },
+  {
+   "sheet": "Hrs",
+   "row": 6,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worker": "Joan Fennimore",
+    "worked_on": "2025-09-15",
+    "seconds": 25200,
+    "job": "D-34",
+    "notes": "Stripping"
+   }
+  },
+  {
+   "sheet": "Hrs",
+   "row": 7,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worker": "Joan Fennimore",
+    "worked_on": "2025-09-16",
+    "seconds": 30600,
+    "job": "D-34",
+    "notes": "Hanging"
+   }
+  },
+  {
+   "sheet": "Hrs",
+   "row": 8,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worker": "Skye Rennick",
+    "worked_on": "2025-10-13",
+    "seconds": 25200,
+    "job": "D-36"
+   }
+  },
+  {
+   "sheet": "Hrs",
+   "row": 9,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worker": "Joan Fennimore",
+    "worked_on": "2025-10-13",
+    "seconds": 25200,
+    "job": "D-36"
+   }
+  },
+  {
+   "sheet": "Hrs",
+   "row": 10,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worker": "Piotr Zawada",
+    "worked_on": "2025-10-27",
+    "seconds": 28800,
+    "job": "D-37"
+   }
+  },
+  {
+   "sheet": "Hrs",
+   "row": 11,
+   "table": "hours",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Hrs",
+   "row": 12,
+   "table": "hours",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Hrs",
+   "row": 13,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worker": "Piotr Zawada",
+    "worked_on": "2025-12-02",
+    "job": "D-38",
+    "seconds": 28800
+   }
+  },
+  {
+   "sheet": "Hrs",
+   "row": 14,
+   "table": "hours",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Phone book",
+   "row": 2,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Larksfoot Hotel",
+    "contact": "Marie",
+    "phone": "01632960811",
+    "address": "Cliff Road",
+    "postcode": "ZZ15 1HA"
+   }
+  },
+  {
+   "sheet": "Phone book",
+   "row": 3,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Mr Emrys Vane",
+    "mobile": "07700900281",
+    "address": "12 Ladder Hill",
+    "postcode": "ZZ15 1HB"
+   }
+  },
+  {
+   "sheet": "Phone book",
+   "row": 4,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Oriel Court Flats",
+    "contact": "Caretaker",
+    "phone": "01632960813",
+    "address": "Oriel Court",
+    "postcode": "ZZ15 1HC"
+   }
+  },
+  {
+   "sheet": "Phone book",
+   "row": 5,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Teasel Tea Rooms",
+    "contact": "Biddy",
+    "phone": "01632960814",
+    "mobile": "07700900284",
+    "address": "1 Green Lane",
+    "postcode": "ZZ15 1HD"
+   }
+  },
+  {
+   "sheet": "Phone book",
+   "row": 6,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Wendle Community Hall",
+    "phone": "01632960815",
+    "address": "Wendle",
+    "postcode": "ZZ15 1HE"
+   }
+  },
+  {
+   "sheet": "Phone book",
+   "row": 7,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Dr Farida Moss",
+    "phone": "01632960816",
+    "address": "The Surgery, Low Street",
+    "postcode": "ZZ15 1HF"
+   }
+  },
+  {
+   "sheet": "Phone book",
+   "row": 8,
+   "table": "customers",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Phone book",
+   "row": 9,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Teazel Tea Rooms",
+    "contact": "Hugh",
+    "phone": "01632960899",
+    "address": "Pier Approach",
+    "postcode": "ZZ16 9JJ"
+   }
+  }
+ ],
+ "listed": [
+  {
+   "sheet": "SALES",
+   "text": "Fennimore Decorators"
+  },
+  {
+   "sheet": "SALES",
+   "text": "Last updated by Joan, 27 Feb"
+  },
+  {
+   "sheet": "SALES",
+   "text": "TOTALS"
+  },
+  {
+   "sheet": "SALES",
+   "text": "Key: Yes means the money is in the bank"
+  },
+  {
+   "sheet": "SALES",
+   "text": "Marie says end of month"
+  },
+  {
+   "sheet": "Diary",
+   "text": "Paint colour"
+  },
+  {
+   "sheet": "Team",
+   "text": "Start year"
+  },
+  {
+   "sheet": "Hrs",
+   "text": "Total"
+  }
+ ]
+}

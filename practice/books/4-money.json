@@ -1,0 +1,217 @@
+{
+ "rows": [
+  {
+   "sheet": "Sales",
+   "row": 2,
+   "ends": "imported",
+   "values": {
+    "number": "S-2",
+    "net": 120050,
+    "vat": null,
+    "gross": null,
+    "status": "paid"
+   }
+  },
+  {
+   "sheet": "Sales",
+   "row": 3,
+   "ends": "imported",
+   "values": {
+    "number": "S-3",
+    "net": 8500,
+    "vat": null,
+    "gross": null,
+    "status": "unpaid"
+   }
+  },
+  {
+   "sheet": "Sales",
+   "row": 4,
+   "ends": "imported",
+   "values": {
+    "number": "S-4",
+    "net": 120050,
+    "vat": 24010,
+    "gross": 144060,
+    "paid_on": "2026-05-01"
+   }
+  },
+  {
+   "sheet": "Sales",
+   "row": 5,
+   "ends": "needs_you",
+   "why": "can't be read"
+  },
+  {
+   "sheet": "Sales",
+   "row": 6,
+   "ends": "needs_you",
+   "why": "can't be read"
+  },
+  {
+   "sheet": "Sales",
+   "row": 7,
+   "ends": "needs_you",
+   "why": "can't be read"
+  },
+  {
+   "sheet": "Sales",
+   "row": 8,
+   "ends": "needs_you",
+   "why": "can't be read"
+  },
+  {
+   "sheet": "Sales",
+   "row": 9,
+   "ends": "needs_you",
+   "why": "negative"
+  },
+  {
+   "sheet": "Sales",
+   "row": 10,
+   "ends": "needs_you",
+   "why": "can't be read"
+  },
+  {
+   "sheet": "Sales",
+   "row": 11,
+   "ends": "needs_you",
+   "why": "another currency"
+  },
+  {
+   "sheet": "Sales",
+   "row": 12,
+   "ends": "needs_you",
+   "why": "another currency"
+  },
+  {
+   "sheet": "Sales",
+   "row": 13,
+   "ends": "needs_you",
+   "why": "can't be read"
+  },
+  {
+   "sheet": "Sales",
+   "row": 14,
+   "ends": "needs_you",
+   "why": "percentage"
+  },
+  {
+   "sheet": "Sales",
+   "row": 15,
+   "ends": "imported",
+   "values": {
+    "number": "S-15",
+    "net": 1003,
+    "vat": 201,
+    "gross": 1204
+   }
+  },
+  {
+   "sheet": "Sales",
+   "row": 16,
+   "ends": "needs_you",
+   "why": "parts of a penny"
+  },
+  {
+   "sheet": "Sales",
+   "row": 17,
+   "ends": "needs_you",
+   "why": "make 600.00, not 610.00"
+  },
+  {
+   "sheet": "Sales",
+   "row": 18,
+   "ends": "needs_you",
+   "why": "but the formula gives"
+  },
+  {
+   "sheet": "Sales",
+   "row": 19,
+   "ends": "needs_you",
+   "why": "shows an error"
+  },
+  {
+   "sheet": "Sales",
+   "row": 20,
+   "ends": "needs_you",
+   "why": "another workbook"
+  },
+  {
+   "sheet": "Sales",
+   "row": 21,
+   "ends": "imported",
+   "values": {
+    "number": "S-21",
+    "net": 32550,
+    "vat": null,
+    "gross": null
+   }
+  },
+  {
+   "sheet": "Sales",
+   "row": 22,
+   "ends": "imported",
+   "values": {
+    "number": "S-22",
+    "net": 30,
+    "vat": null,
+    "gross": null
+   }
+  },
+  {
+   "sheet": "Sales",
+   "row": 23,
+   "ends": "needs_you",
+   "why": "every time"
+  },
+  {
+   "sheet": "Sales",
+   "row": 24,
+   "ends": "needs_you",
+   "why": "an amount or a date"
+  },
+  {
+   "sheet": "Sales",
+   "row": 25,
+   "ends": "needs_you",
+   "why": "shows an error"
+  },
+  {
+   "sheet": "Bills",
+   "row": 2,
+   "ends": "needs_you",
+   "why": "whether VAT is inside"
+  },
+  {
+   "sheet": "Work",
+   "row": 2,
+   "ends": "needs_you",
+   "why": "merged over several rows"
+  },
+  {
+   "sheet": "Work",
+   "row": 3,
+   "ends": "needs_you",
+   "why": "merged over several rows"
+  },
+  {
+   "sheet": "Work",
+   "row": 4,
+   "ends": "imported",
+   "values": {
+    "number": "4",
+    "price": 125000,
+    "price_basis": "unstated"
+   }
+  }
+ ],
+ "listed": [],
+ "money": {
+  "Sales|net": 403383,
+  "Sales|vat": 36211,
+  "Sales|gross": 218264,
+  "Bills|amount": 5000,
+  "Work|price": 215000
+ }
+}

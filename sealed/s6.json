@@ -1,0 +1,480 @@
+{
+ "rows": [
+  {
+   "sheet": "Orders",
+   "row": 2,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "A17",
+    "customer": "Hazelmere Homes",
+    "title": "Six oak doors",
+    "worker": "Wim Decker",
+    "price": 312000,
+    "status": "done",
+    "starts_on": "2025-02-03",
+    "ends_on": "2025-02-14"
+   }
+  },
+  {
+   "sheet": "Orders",
+   "row": 3,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "A18",
+    "customer": "Mossop Dental",
+    "title": "Reception counter",
+    "worker": "Wim Decker",
+    "price": 264000,
+    "status": "done",
+    "starts_on": "2025-03-10",
+    "ends_on": "2025-03-21"
+   }
+  },
+  {
+   "sheet": "Orders",
+   "row": 4,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "A19",
+    "customer": "Kerensa Dole",
+    "title": "Alcove shelves",
+    "worker": "Lotte Crane",
+    "status": "done",
+    "starts_on": "2025-04-07",
+    "ends_on": "2025-04-08",
+    "price": 57600
+   }
+  },
+  {
+   "sheet": "Orders",
+   "row": 5,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "A20",
+    "customer": "Hazelmere Homes",
+    "title": "Staircase",
+    "worker": "Wim Decker",
+    "status": "done",
+    "starts_on": "2025-05-05",
+    "ends_on": "2025-05-30",
+    "price": 744000
+   }
+  },
+  {
+   "sheet": "Orders",
+   "row": 6,
+   "table": "jobs",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Orders",
+   "row": 7,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "A22",
+    "customer": "Tolvan Theatre",
+    "title": "Box office hatch",
+    "worker": "Lotte Crane",
+    "price": 40800,
+    "status": "done",
+    "starts_on": "2025-06-16",
+    "ends_on": "2025-06-17"
+   }
+  },
+  {
+   "sheet": "Orders",
+   "row": 8,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "A23",
+    "customer": "Rook & Daughters",
+    "title": "Shopfront",
+    "worker": "Wim Decker",
+    "price": 936000,
+    "status": "done",
+    "starts_on": "2025-07-07",
+    "ends_on": "2025-07-25"
+   }
+  },
+  {
+   "sheet": "Orders",
+   "row": 9,
+   "table": "jobs",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Orders",
+   "row": 10,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "A25",
+    "customer": "Mossop Dental",
+    "title": "Cupboard doors",
+    "worker": "Lotte Crane",
+    "price": 74400,
+    "status": "done",
+    "starts_on": "2025-09-08",
+    "ends_on": "2025-09-10"
+   }
+  },
+  {
+   "sheet": "Orders",
+   "row": 11,
+   "table": "jobs",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Orders",
+   "row": 12,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "A27",
+    "customer": "Sprocket Cycles",
+    "title": "Display plinths",
+    "worker": "Lotte Crane",
+    "status": "in progress",
+    "starts_on": "2026-01-12",
+    "price": 132000
+   }
+  },
+  {
+   "sheet": "Orders",
+   "row": 13,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "A28",
+    "customer": "Hazelmere Homes",
+    "title": "Skirting, plot 4",
+    "worker": "Wim Decker",
+    "price": 186000,
+    "status": "booked",
+    "starts_on": "2026-02-02"
+   }
+  },
+  {
+   "sheet": "Orders",
+   "row": 14,
+   "table": "jobs",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Quotes 2026",
+   "row": 2,
+   "table": "quotes",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Quotes 2026",
+   "row": 3,
+   "table": "quotes",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Quotes 2026",
+   "row": 4,
+   "table": "quotes",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Quotes 2026",
+   "row": 5,
+   "table": "quotes",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Sales ledger",
+   "row": 2,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "HJ-1",
+    "customer": "Hazelmere Homes",
+    "issued_on": "2025-02-17",
+    "due_on": "2025-03-19",
+    "net": 260000,
+    "vat": 52000,
+    "gross": 312000,
+    "status": "paid",
+    "job": "A17"
+   }
+  },
+  {
+   "sheet": "Sales ledger",
+   "row": 3,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "HJ-2",
+    "customer": "Mossop Dental",
+    "issued_on": "2025-03-24",
+    "due_on": "2025-04-23",
+    "net": 220000,
+    "vat": 44000,
+    "gross": 264000,
+    "status": "paid",
+    "job": "A18"
+   }
+  },
+  {
+   "sheet": "Sales ledger",
+   "row": 4,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "HJ-3",
+    "customer": "Kerensa Dole",
+    "issued_on": "2025-04-09",
+    "due_on": "2025-05-09",
+    "net": 48000,
+    "vat": 9600,
+    "gross": 57600,
+    "status": "paid",
+    "job": "A19"
+   }
+  },
+  {
+   "sheet": "Sales ledger",
+   "row": 5,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "HJ-4",
+    "customer": "Hazelmere Homes",
+    "issued_on": "2025-06-02",
+    "due_on": "2025-07-02",
+    "net": 620000,
+    "vat": 124000,
+    "gross": 744000,
+    "status": "paid",
+    "job": "A20"
+   }
+  },
+  {
+   "sheet": "Sales ledger",
+   "row": 6,
+   "table": "invoices",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Sales ledger",
+   "row": 7,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "HJ-6",
+    "customer": "Tolvan Theatre",
+    "issued_on": "2025-06-18",
+    "due_on": "2025-07-18",
+    "net": 34000,
+    "vat": 6800,
+    "gross": 40800,
+    "status": "paid",
+    "job": "A22"
+   }
+  },
+  {
+   "sheet": "Sales ledger",
+   "row": 8,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "HJ-7",
+    "issued_on": "2025-07-28",
+    "due_on": "2025-08-27",
+    "net": 780000,
+    "vat": 156000,
+    "gross": 936000,
+    "status": "paid",
+    "job": "A23",
+    "customer": "Rook & Daughters"
+   }
+  },
+  {
+   "sheet": "Sales ledger",
+   "row": 9,
+   "table": "invoices",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Sales ledger",
+   "row": 10,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "HJ-9",
+    "customer": "Mossop Dental",
+    "issued_on": "2025-09-15",
+    "due_on": "2025-10-15",
+    "net": 6000,
+    "vat": 1200,
+    "gross": 7200,
+    "status": "unpaid"
+   }
+  },
+  {
+   "sheet": "Sales ledger",
+   "row": 11,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "HJ-10",
+    "customer": "Sprocket Cycles",
+    "issued_on": "2026-01-30",
+    "due_on": "2026-03-01",
+    "net": 55000,
+    "vat": 11000,
+    "gross": 66000,
+    "status": "unpaid",
+    "job": "A27"
+   }
+  },
+  {
+   "sheet": "Sales ledger",
+   "row": 12,
+   "table": "invoices",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Addresses",
+   "row": 2,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Hazelmere Homes",
+    "contact": "Bryn Oakes",
+    "phone": "01632960601",
+    "address": "Site Office, Hazelmere",
+    "postcode": "ZZ12 1FA"
+   }
+  },
+  {
+   "sheet": "Addresses",
+   "row": 3,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Mossop Dental",
+    "contact": "Ines",
+    "phone": "01632960602",
+    "address": "20 Bridge Street",
+    "postcode": "ZZ12 1FB"
+   }
+  },
+  {
+   "sheet": "Addresses",
+   "row": 4,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Kerensa Dole",
+    "phone": "01632960603",
+    "address": "15 Quarry Bank",
+    "postcode": "ZZ12 1FC"
+   }
+  },
+  {
+   "sheet": "Addresses",
+   "row": 5,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Tolvan Theatre",
+    "contact": "Stage door",
+    "phone": "01632960604",
+    "address": "Tolvan Square",
+    "postcode": "ZZ12 1FD"
+   }
+  },
+  {
+   "sheet": "Addresses",
+   "row": 6,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Rook & Daughters",
+    "contact": "Meg Rook",
+    "phone": "01632960605",
+    "address": "3 The Shambles",
+    "postcode": "ZZ12 1FE"
+   }
+  },
+  {
+   "sheet": "Addresses",
+   "row": 7,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Sprocket Cycles",
+    "contact": "Zed",
+    "phone": "01632960606",
+    "address": "Arch 8, Viaduct Road",
+    "postcode": "ZZ12 1FF"
+   }
+  }
+ ],
+ "listed": [
+  {
+   "sheet": "Orders",
+   "text": "Timber"
+  },
+  {
+   "sheet": "Orders",
+   "text": "Includes the newel posts"
+  },
+  {
+   "sheet": "Sales ledger",
+   "text": "Total to date"
+  },
+  {
+   "sheet": "Scratch",
+   "text": "waste factor 12 percent on oak"
+  },
+  {
+   "sheet": "Scratch",
+   "text": "ask Wim about the bandsaw guard"
+  }
+ ]
+}

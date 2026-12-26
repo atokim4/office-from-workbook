@@ -1,0 +1,640 @@
+{
+ "rows": [
+  {
+   "sheet": "CLIENT LIST",
+   "row": 4,
+   "table": "customers",
+   "ends": "imported",
+   "clean": false,
+   "values": {
+    "name": "Marlpit Veterinary Surgery",
+    "contact": "Jess Tarn",
+    "phone": "01632960201",
+    "email": "desk@marlpit.example",
+    "address": "2 Marlpit Way",
+    "postcode": "ZZ5 1AA",
+    "notes": "Key safe by side gate",
+    "mobile": "07700900261"
+   }
+  },
+  {
+   "sheet": "CLIENT LIST",
+   "row": 5,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Mr R Haddow",
+    "mobile": "07700900202",
+    "email": "haddow@mail.example",
+    "address": "11 Beech Avenue",
+    "postcode": "ZZ5 1AB"
+   }
+  },
+  {
+   "sheet": "CLIENT LIST",
+   "row": 6,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Osprey Lettings Limited",
+    "contact": "Nadia Cole",
+    "phone": "01632960203",
+    "email": "repairs@osprey.example",
+    "address": "Osprey House, Dock Road",
+    "postcode": "ZZ5 2AC",
+    "notes": "Invoice monthly"
+   }
+  },
+  {
+   "sheet": "CLIENT LIST",
+   "row": 7,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "The Copper Kettle",
+    "contact": "Bina Rao",
+    "email": "bina@copperkettle.example",
+    "address": "61 High Street",
+    "postcode": "ZZ5 2AD",
+    "phone": "01632960204"
+   }
+  },
+  {
+   "sheet": "CLIENT LIST",
+   "row": 8,
+   "table": "customers",
+   "ends": "imported",
+   "clean": false,
+   "values": {
+    "name": "Whinfield Primary School",
+    "contact": "Mr Tolley",
+    "email": "office@whinfield.example",
+    "address": "Whinfield Lane",
+    "postcode": "ZZ5 3AE",
+    "phone": "01632960205"
+   }
+  },
+  {
+   "sheet": "CLIENT LIST",
+   "row": 9,
+   "table": "customers",
+   "ends": "merged",
+   "clean": false,
+   "into": "CLIENT LIST row 4"
+  },
+  {
+   "sheet": "CLIENT LIST",
+   "row": 10,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Dunlin Court Residents",
+    "contact": "Pete Farr",
+    "phone": "01632960206",
+    "email": "pete@dunlincourt.example",
+    "address": "Dunlin Court",
+    "postcode": "ZZ5 3AF"
+   }
+  },
+  {
+   "sheet": "CLIENT LIST",
+   "row": 11,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Mrs Ivy Bellweather",
+    "phone": "01632960207",
+    "address": "3 The Paddocks",
+    "postcode": "ZZ5 4AG",
+    "notes": "Hard of hearing, please knock"
+   }
+  },
+  {
+   "sheet": "CLIENT LIST",
+   "row": 12,
+   "table": "customers",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "CLIENT LIST",
+   "row": 13,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Saffron & Sage Catering",
+    "contact": "Dev Anand",
+    "phone": "01632960208",
+    "mobile": "07700900208",
+    "email": "dev@saffronsage.example",
+    "address": "Unit 3, Kiln Yard",
+    "postcode": "ZZ5 4AH"
+   }
+  },
+  {
+   "sheet": "CLIENT LIST",
+   "row": 14,
+   "table": "customers",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "CLIENT LIST",
+   "row": 15,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Lionel Quist",
+    "email": "quist@mail.example",
+    "address": "9 Weir Cottages",
+    "postcode": "ZZ5 5AK",
+    "mobile": "07700900210"
+   }
+  },
+  {
+   "sheet": "Lads",
+   "row": 2,
+   "table": "staff",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Craig Thornbeck",
+    "role": "Owner",
+    "rate": 4200,
+    "mobile": "07700900221"
+   }
+  },
+  {
+   "sheet": "Lads",
+   "row": 3,
+   "table": "staff",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Danuta Zielak",
+    "role": "Gas engineer",
+    "rate": 2850,
+    "mobile": "07700900222"
+   }
+  },
+  {
+   "sheet": "Lads",
+   "row": 4,
+   "table": "staff",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Owen Prosser",
+    "role": "Plumber",
+    "mobile": "07700900223",
+    "rate": 2475
+   }
+  },
+  {
+   "sheet": "Lads",
+   "row": 5,
+   "table": "staff",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Kit Mbeki",
+    "role": "Apprentice",
+    "rate": 1190
+   }
+  },
+  {
+   "sheet": "Job book 25-26",
+   "row": 2,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "3101",
+    "customer": "Marlpit Veterinary Surgery",
+    "title": "Replace leaking cylinder",
+    "starts_on": "2025-09-15",
+    "ends_on": "2025-09-16",
+    "status": "invoiced",
+    "worker": "Danuta Zielak",
+    "price": 114000
+   }
+  },
+  {
+   "sheet": "Job book 25-26",
+   "row": 3,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "3102",
+    "customer": "Mr R Haddow",
+    "title": "Annual boiler service",
+    "starts_on": "2025-09-22",
+    "ends_on": "2025-09-22",
+    "status": "done",
+    "worker": "Danuta Zielak",
+    "price": 8500
+   }
+  },
+  {
+   "sheet": "Job book 25-26",
+   "row": 4,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "3103",
+    "customer": "The Copper Kettle",
+    "title": "Unblock grease trap",
+    "starts_on": "2025-10-02",
+    "ends_on": "2025-10-02",
+    "status": "invoiced",
+    "worker": "Owen Prosser",
+    "price": 16050,
+    "notes": "Out of hours"
+   }
+  },
+  {
+   "sheet": "Job book 25-26",
+   "row": 5,
+   "table": "jobs",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Job book 25-26",
+   "row": 6,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "3105",
+    "customer": "Whinfield Primary School",
+    "title": "Fit three push taps",
+    "status": "done",
+    "worker": "Owen Prosser",
+    "starts_on": "2025-10-20",
+    "ends_on": "2025-10-21",
+    "price": 31200
+   }
+  },
+  {
+   "sheet": "Job book 25-26",
+   "row": 7,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "3106",
+    "customer": "Dunlin Court Residents",
+    "title": "Riser pipe repair",
+    "starts_on": "2025-11-04",
+    "ends_on": "2025-11-06",
+    "status": "done",
+    "worker": "Craig Thornbeck",
+    "price": 146050
+   }
+  },
+  {
+   "sheet": "Job book 25-26",
+   "row": 8,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "3107",
+    "customer": "Mrs Ivy Bellweather",
+    "title": "Stopcock seized",
+    "starts_on": "2025-11-18",
+    "status": "cancelled",
+    "worker": "Owen Prosser",
+    "price": 7000,
+    "notes": "Neighbour sorted it"
+   }
+  },
+  {
+   "sheet": "Job book 25-26",
+   "row": 9,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "3108",
+    "title": "Gas interlock install",
+    "starts_on": "2025-12-01",
+    "ends_on": "2025-12-03",
+    "status": "invoiced",
+    "worker": "Danuta Zielak",
+    "price": 98000,
+    "customer": "Saffron & Sage Catering"
+   }
+  },
+  {
+   "sheet": "Job book 25-26",
+   "row": 10,
+   "table": "jobs",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Job book 25-26",
+   "row": 11,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "3110",
+    "customer": "Lionel Quist",
+    "title": "Radiator swap x 4",
+    "starts_on": "2026-01-12",
+    "ends_on": "2026-01-13",
+    "status": "done",
+    "worker": "Owen Prosser",
+    "price": 64000
+   }
+  },
+  {
+   "sheet": "Job book 25-26",
+   "row": 12,
+   "table": "jobs",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Job book 25-26",
+   "row": 13,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "3112",
+    "customer": "Whinfield Primary School",
+    "title": "Legionella flush",
+    "starts_on": "2026-02-16",
+    "status": "booked",
+    "worker": "Craig Thornbeck",
+    "price": 39500
+   }
+  },
+  {
+   "sheet": "Job book 25-26",
+   "row": 14,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "3113",
+    "customer": "The Copper Kettle",
+    "title": "Hot water boiler descale",
+    "starts_on": "2026-02-23",
+    "status": "in progress",
+    "worker": "Danuta Zielak",
+    "price": 21000
+   }
+  },
+  {
+   "sheet": "Job book 25-26",
+   "row": 15,
+   "table": "jobs",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Job book 25-26",
+   "row": 16,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "3115",
+    "customer": "Marlpit Veterinary Surgery",
+    "title": "Dog wash waste pipe",
+    "starts_on": "2026-03-16",
+    "status": "booked",
+    "worker": "Owen Prosser",
+    "price": 26500
+   }
+  },
+  {
+   "sheet": "Timesheets",
+   "row": 2,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2025-09-15",
+    "worker": "Danuta Zielak",
+    "job": "3101",
+    "seconds": 28800
+   }
+  },
+  {
+   "sheet": "Timesheets",
+   "row": 3,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2025-09-16",
+    "worker": "Danuta Zielak",
+    "job": "3101",
+    "seconds": 23400,
+    "notes": "Drained down"
+   }
+  },
+  {
+   "sheet": "Timesheets",
+   "row": 4,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2025-09-22",
+    "worker": "Danuta Zielak",
+    "job": "3102",
+    "seconds": 3600
+   }
+  },
+  {
+   "sheet": "Timesheets",
+   "row": 5,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2025-10-02",
+    "worker": "Owen Prosser",
+    "job": "3103",
+    "seconds": 9000
+   }
+  },
+  {
+   "sheet": "Timesheets",
+   "row": 6,
+   "table": "hours",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Timesheets",
+   "row": 7,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2025-10-20",
+    "worker": "Owen Prosser",
+    "job": "3105",
+    "seconds": 27000
+   }
+  },
+  {
+   "sheet": "Timesheets",
+   "row": 8,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2025-10-21",
+    "worker": "Owen Prosser",
+    "job": "3105",
+    "seconds": 11700
+   }
+  },
+  {
+   "sheet": "Timesheets",
+   "row": 9,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2025-11-04",
+    "worker": "Craig Thornbeck",
+    "job": "3106",
+    "seconds": 25200
+   }
+  },
+  {
+   "sheet": "Timesheets",
+   "row": 10,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2025-11-05",
+    "worker": "Craig Thornbeck",
+    "job": "3106",
+    "seconds": 25200
+   }
+  },
+  {
+   "sheet": "Timesheets",
+   "row": 11,
+   "table": "hours",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Timesheets",
+   "row": 12,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2025-12-01",
+    "worker": "Danuta Zielak",
+    "job": "3108",
+    "seconds": 28800
+   }
+  },
+  {
+   "sheet": "Timesheets",
+   "row": 13,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2025-12-02",
+    "worker": "Danuta Zielak",
+    "job": "3108",
+    "seconds": 27900
+   }
+  },
+  {
+   "sheet": "Timesheets",
+   "row": 14,
+   "table": "hours",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Timesheets",
+   "row": 15,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2026-01-12",
+    "worker": "Owen Prosser",
+    "job": "3110",
+    "seconds": 28800
+   }
+  },
+  {
+   "sheet": "Timesheets",
+   "row": 16,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2026-01-13",
+    "worker": "Kit Mbeki",
+    "job": "3110",
+    "seconds": 18000,
+    "notes": "Helping Owen"
+   }
+  },
+  {
+   "sheet": "Timesheets",
+   "row": 17,
+   "table": "hours",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "worked_on": "2026-01-14",
+    "worker": "Kit Mbeki",
+    "seconds": 21600,
+    "notes": "College day"
+   }
+  }
+ ],
+ "listed": [
+  {
+   "sheet": "CLIENT LIST",
+   "text": "Thornbeck Plumbing & Heating - client list"
+  },
+  {
+   "sheet": "CLIENT LIST",
+   "text": "Boiler make"
+  },
+  {
+   "sheet": "Job book 25-26",
+   "text": "Total"
+  },
+  {
+   "sheet": "Job book 25-26",
+   "text": "Everything before 3101 is in the old red book"
+  },
+  {
+   "sheet": "Job book 25-26",
+   "text": "Bina says use the back door after 9pm"
+  }
+ ]
+}

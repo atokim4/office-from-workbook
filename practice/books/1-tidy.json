@@ -1,0 +1,1683 @@
+{
+ "rows": [
+  {
+   "sheet": "Customers",
+   "row": 2,
+   "ends": "imported",
+   "values": {
+    "name": "Brightwater Dental Ltd",
+    "contact": "Orla Finch",
+    "phone": "01632960101",
+    "email": "desk@brightwater.example",
+    "address": "4 Quay Street, Wexcombe",
+    "postcode": "ZZ1 4AB"
+   }
+  },
+  {
+   "sheet": "Customers",
+   "row": 3,
+   "ends": "imported",
+   "values": {
+    "name": "Tessaly Court Management",
+    "contact": "Ivo Marsh",
+    "phone": "01632960102",
+    "email": "ivo@tessaly.example",
+    "address": "Tessaly Court, Hill Road",
+    "postcode": "ZZ1 5CD"
+   }
+  },
+  {
+   "sheet": "Customers",
+   "row": 4,
+   "ends": "imported",
+   "values": {
+    "name": "Pennywhistle Nursery",
+    "contact": "Ada Rook",
+    "phone": "01632960103",
+    "email": "office@pennywhistle.example",
+    "address": "18 Lark Lane",
+    "postcode": "ZZ2 1EF"
+   }
+  },
+  {
+   "sheet": "Customers",
+   "row": 5,
+   "ends": "imported",
+   "values": {
+    "name": "Mrs D Okonjo",
+    "contact": null,
+    "phone": "07700900104",
+    "email": "d.okonjo@mail.example",
+    "address": "7 Fen View",
+    "postcode": "ZZ2 3GH"
+   }
+  },
+  {
+   "sheet": "Customers",
+   "row": 6,
+   "ends": "imported",
+   "values": {
+    "name": "Harbour & Vine Restaurant",
+    "contact": "Leo Santos",
+    "phone": "01632960105",
+    "email": "leo@harbourvine.example",
+    "address": "The Old Slipway",
+    "postcode": "ZZ3 7JK"
+   }
+  },
+  {
+   "sheet": "Customers",
+   "row": 7,
+   "ends": "imported",
+   "values": {
+    "name": "Kestrel Self Storage",
+    "contact": "Una Boyd",
+    "phone": "01632960106",
+    "email": "una@kestrel.example",
+    "address": "Unit 9, Ropewalk Estate",
+    "postcode": "ZZ3 8LM"
+   }
+  },
+  {
+   "sheet": "Customers",
+   "row": 8,
+   "ends": "imported",
+   "values": {
+    "name": "St Bride's Parish Hall",
+    "contact": "Colm Reid",
+    "phone": "01632960107",
+    "email": "hall@stbrides.example",
+    "address": "Church Row",
+    "postcode": "ZZ4 2NP"
+   }
+  },
+  {
+   "sheet": "Customers",
+   "row": 9,
+   "ends": "imported",
+   "values": {
+    "name": "Aldous Ferreira",
+    "contact": null,
+    "phone": "07700900108",
+    "email": "aldous@mail.example",
+    "address": "33 Mill Rise",
+    "postcode": "ZZ4 6QR"
+   }
+  },
+  {
+   "sheet": "Staff",
+   "row": 2,
+   "ends": "imported",
+   "values": {
+    "name": "Maeve Dunmore",
+    "role": "Owner",
+    "rate": 4500
+   }
+  },
+  {
+   "sheet": "Staff",
+   "row": 3,
+   "ends": "imported",
+   "values": {
+    "name": "Tomasz Wilk",
+    "role": "Electrician",
+    "rate": 2650
+   }
+  },
+  {
+   "sheet": "Staff",
+   "row": 4,
+   "ends": "imported",
+   "values": {
+    "name": "Priti Nair",
+    "role": "Electrician",
+    "rate": 2700
+   }
+  },
+  {
+   "sheet": "Staff",
+   "row": 5,
+   "ends": "imported",
+   "values": {
+    "name": "Gareth Pugh",
+    "role": "Electrician",
+    "rate": 2475
+   }
+  },
+  {
+   "sheet": "Staff",
+   "row": 6,
+   "ends": "imported",
+   "values": {
+    "name": "Sol Abara",
+    "role": "Apprentice",
+    "rate": 1250
+   }
+  },
+  {
+   "sheet": "Staff",
+   "row": 7,
+   "ends": "imported",
+   "values": {
+    "name": "Fern Castle",
+    "role": "Office",
+    "rate": 1600
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 2,
+   "ends": "imported",
+   "values": {
+    "number": "2001",
+    "customer": "Brightwater Dental Ltd",
+    "title": "Consumer unit change",
+    "starts_on": "2026-01-05",
+    "ends_on": "2026-01-07",
+    "status": "booked",
+    "worker": "Tomasz Wilk",
+    "price": 18000,
+    "price_basis": "net"
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 3,
+   "ends": "imported",
+   "values": {
+    "number": "2002",
+    "customer": "Tessaly Court Management",
+    "title": "Emergency lighting test",
+    "starts_on": "2026-01-14",
+    "ends_on": "2026-01-16",
+    "status": "in progress",
+    "worker": "Priti Nair",
+    "price": 21725,
+    "price_basis": "net"
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 4,
+   "ends": "imported",
+   "values": {
+    "number": "2003",
+    "customer": "Pennywhistle Nursery",
+    "title": "EV charger",
+    "starts_on": "2026-01-23",
+    "ends_on": "2026-01-25",
+    "status": "done",
+    "worker": "Gareth Pugh",
+    "price": 25450,
+    "price_basis": "net"
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 5,
+   "ends": "imported",
+   "values": {
+    "number": "2004",
+    "customer": "Mrs D Okonjo",
+    "title": "Rewire of first floor",
+    "starts_on": "2026-02-01",
+    "ends_on": "2026-02-03",
+    "status": "invoiced",
+    "worker": "Tomasz Wilk",
+    "price": 29175,
+    "price_basis": "net"
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 6,
+   "ends": "imported",
+   "values": {
+    "number": "2005",
+    "customer": "Harbour & Vine Restaurant",
+    "title": "Fault finding, tripping RCD",
+    "starts_on": "2026-02-10",
+    "ends_on": "2026-02-12",
+    "status": "booked",
+    "worker": "Priti Nair",
+    "price": 32900,
+    "price_basis": "net"
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 7,
+   "ends": "imported",
+   "values": {
+    "number": "2006",
+    "customer": "Kestrel Self Storage",
+    "title": "Consumer unit change",
+    "starts_on": "2026-02-19",
+    "ends_on": "2026-02-21",
+    "status": "in progress",
+    "worker": "Gareth Pugh",
+    "price": 36625,
+    "price_basis": "net"
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 8,
+   "ends": "imported",
+   "values": {
+    "number": "2007",
+    "customer": "St Bride's Parish Hall",
+    "title": "Emergency lighting test",
+    "starts_on": "2026-02-28",
+    "ends_on": "2026-03-02",
+    "status": "done",
+    "worker": "Tomasz Wilk",
+    "price": 40350,
+    "price_basis": "net"
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 9,
+   "ends": "imported",
+   "values": {
+    "number": "2008",
+    "customer": "Aldous Ferreira",
+    "title": "EV charger",
+    "starts_on": "2026-03-09",
+    "ends_on": "2026-03-11",
+    "status": "invoiced",
+    "worker": "Priti Nair",
+    "price": 44075,
+    "price_basis": "net"
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 10,
+   "ends": "imported",
+   "values": {
+    "number": "2009",
+    "customer": "Brightwater Dental Ltd",
+    "title": "Rewire of first floor",
+    "starts_on": "2026-03-18",
+    "ends_on": "2026-03-20",
+    "status": "booked",
+    "worker": "Gareth Pugh",
+    "price": 47800,
+    "price_basis": "net"
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 11,
+   "ends": "imported",
+   "values": {
+    "number": "2010",
+    "customer": "Tessaly Court Management",
+    "title": "Fault finding, tripping RCD",
+    "starts_on": "2026-03-27",
+    "ends_on": "2026-03-29",
+    "status": "in progress",
+    "worker": "Tomasz Wilk",
+    "price": 51525,
+    "price_basis": "net"
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 12,
+   "ends": "imported",
+   "values": {
+    "number": "2011",
+    "customer": "Pennywhistle Nursery",
+    "title": "Consumer unit change",
+    "starts_on": "2026-04-05",
+    "ends_on": "2026-04-07",
+    "status": "done",
+    "worker": "Priti Nair",
+    "price": 55250,
+    "price_basis": "net"
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 13,
+   "ends": "imported",
+   "values": {
+    "number": "2012",
+    "customer": "Mrs D Okonjo",
+    "title": "Emergency lighting test",
+    "starts_on": "2026-04-14",
+    "ends_on": "2026-04-16",
+    "status": "invoiced",
+    "worker": "Gareth Pugh",
+    "price": 58975,
+    "price_basis": "net"
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 14,
+   "ends": "imported",
+   "values": {
+    "number": "2013",
+    "customer": "Harbour & Vine Restaurant",
+    "title": "EV charger",
+    "starts_on": "2026-04-23",
+    "ends_on": "2026-04-25",
+    "status": "booked",
+    "worker": "Tomasz Wilk",
+    "price": 62700,
+    "price_basis": "net"
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 15,
+   "ends": "imported",
+   "values": {
+    "number": "2014",
+    "customer": "Kestrel Self Storage",
+    "title": "Rewire of first floor",
+    "starts_on": "2026-05-02",
+    "ends_on": "2026-05-04",
+    "status": "in progress",
+    "worker": "Priti Nair",
+    "price": 66425,
+    "price_basis": "net"
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 16,
+   "ends": "imported",
+   "values": {
+    "number": "2015",
+    "customer": "St Bride's Parish Hall",
+    "title": "Fault finding, tripping RCD",
+    "starts_on": "2026-05-11",
+    "ends_on": "2026-05-13",
+    "status": "done",
+    "worker": "Gareth Pugh",
+    "price": 70150,
+    "price_basis": "net"
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 17,
+   "ends": "imported",
+   "values": {
+    "number": "2016",
+    "customer": "Aldous Ferreira",
+    "title": "Consumer unit change",
+    "starts_on": "2026-05-20",
+    "ends_on": "2026-05-22",
+    "status": "invoiced",
+    "worker": "Tomasz Wilk",
+    "price": 73875,
+    "price_basis": "net"
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 18,
+   "ends": "imported",
+   "values": {
+    "number": "2017",
+    "customer": "Brightwater Dental Ltd",
+    "title": "Emergency lighting test",
+    "starts_on": "2026-05-29",
+    "ends_on": "2026-05-31",
+    "status": "booked",
+    "worker": "Priti Nair",
+    "price": 77600,
+    "price_basis": "net"
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 19,
+   "ends": "imported",
+   "values": {
+    "number": "2018",
+    "customer": "Tessaly Court Management",
+    "title": "EV charger",
+    "starts_on": "2026-06-07",
+    "ends_on": "2026-06-09",
+    "status": "in progress",
+    "worker": "Gareth Pugh",
+    "price": 81325,
+    "price_basis": "net"
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 20,
+   "ends": "imported",
+   "values": {
+    "number": "2019",
+    "customer": "Pennywhistle Nursery",
+    "title": "Rewire of first floor",
+    "starts_on": "2026-06-16",
+    "ends_on": "2026-06-18",
+    "status": "done",
+    "worker": "Tomasz Wilk",
+    "price": 85050,
+    "price_basis": "net"
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 21,
+   "ends": "imported",
+   "values": {
+    "number": "2020",
+    "customer": "Mrs D Okonjo",
+    "title": "Fault finding, tripping RCD",
+    "starts_on": "2026-06-25",
+    "ends_on": "2026-06-27",
+    "status": "invoiced",
+    "worker": "Priti Nair",
+    "price": 88775,
+    "price_basis": "net"
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 22,
+   "ends": "imported",
+   "values": {
+    "number": "2021",
+    "customer": "Harbour & Vine Restaurant",
+    "title": "Consumer unit change",
+    "starts_on": "2026-07-04",
+    "ends_on": "2026-07-06",
+    "status": "booked",
+    "worker": "Gareth Pugh",
+    "price": 92500,
+    "price_basis": "net"
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 23,
+   "ends": "imported",
+   "values": {
+    "number": "2022",
+    "customer": "Kestrel Self Storage",
+    "title": "Emergency lighting test",
+    "starts_on": "2026-07-13",
+    "ends_on": "2026-07-15",
+    "status": "in progress",
+    "worker": "Tomasz Wilk",
+    "price": 96225,
+    "price_basis": "net"
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 24,
+   "ends": "imported",
+   "values": {
+    "number": "2023",
+    "customer": "St Bride's Parish Hall",
+    "title": "EV charger",
+    "starts_on": "2026-07-22",
+    "ends_on": "2026-07-24",
+    "status": "done",
+    "worker": "Priti Nair",
+    "price": 99950,
+    "price_basis": "net"
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 25,
+   "ends": "imported",
+   "values": {
+    "number": "2024",
+    "customer": "Aldous Ferreira",
+    "title": "Rewire of first floor",
+    "starts_on": "2026-07-31",
+    "ends_on": "2026-08-02",
+    "status": "invoiced",
+    "worker": "Gareth Pugh",
+    "price": 103675,
+    "price_basis": "net"
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 26,
+   "ends": "imported",
+   "values": {
+    "number": "2025",
+    "customer": "Brightwater Dental Ltd",
+    "title": "Fault finding, tripping RCD",
+    "starts_on": "2026-08-09",
+    "ends_on": "2026-08-11",
+    "status": "booked",
+    "worker": "Tomasz Wilk",
+    "price": 107400,
+    "price_basis": "net"
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 27,
+   "ends": "imported",
+   "values": {
+    "number": "2026",
+    "customer": "Tessaly Court Management",
+    "title": "Consumer unit change",
+    "starts_on": "2026-08-18",
+    "ends_on": "2026-08-20",
+    "status": "in progress",
+    "worker": "Priti Nair",
+    "price": 111125,
+    "price_basis": "net"
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 28,
+   "ends": "imported",
+   "values": {
+    "number": "2027",
+    "customer": "Pennywhistle Nursery",
+    "title": "Emergency lighting test",
+    "starts_on": "2026-08-27",
+    "ends_on": "2026-08-29",
+    "status": "done",
+    "worker": "Gareth Pugh",
+    "price": 114850,
+    "price_basis": "net"
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 29,
+   "ends": "imported",
+   "values": {
+    "number": "2028",
+    "customer": "Mrs D Okonjo",
+    "title": "EV charger",
+    "starts_on": "2026-09-05",
+    "ends_on": "2026-09-07",
+    "status": "invoiced",
+    "worker": "Tomasz Wilk",
+    "price": 118575,
+    "price_basis": "net"
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 30,
+   "ends": "imported",
+   "values": {
+    "number": "2029",
+    "customer": "Harbour & Vine Restaurant",
+    "title": "Rewire of first floor",
+    "starts_on": "2026-09-14",
+    "ends_on": "2026-09-16",
+    "status": "booked",
+    "worker": "Priti Nair",
+    "price": 122300,
+    "price_basis": "net"
+   }
+  },
+  {
+   "sheet": "Jobs",
+   "row": 31,
+   "ends": "imported",
+   "values": {
+    "number": "2030",
+    "customer": "Kestrel Self Storage",
+    "title": "Fault finding, tripping RCD",
+    "starts_on": "2026-09-23",
+    "ends_on": "2026-09-25",
+    "status": "in progress",
+    "worker": "Gareth Pugh",
+    "price": 126025,
+    "price_basis": "net"
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 2,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-02-02",
+    "worker": "Tomasz Wilk",
+    "job": "2001",
+    "seconds": 27000,
+    "notes": "Late finish"
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 3,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-02-03",
+    "worker": "Priti Nair",
+    "job": "2002",
+    "seconds": 28800,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 4,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-02-04",
+    "worker": "Gareth Pugh",
+    "job": "2003",
+    "seconds": 15300,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 5,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-02-05",
+    "worker": "Sol Abara",
+    "job": "2004",
+    "seconds": 26388,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 6,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-02-06",
+    "worker": "Tomasz Wilk",
+    "job": "2005",
+    "seconds": 27000,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 7,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-02-07",
+    "worker": "Priti Nair",
+    "job": "2006",
+    "seconds": 28800,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 8,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-02-08",
+    "worker": "Gareth Pugh",
+    "job": "2007",
+    "seconds": 15300,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 9,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-02-09",
+    "worker": "Sol Abara",
+    "job": "2008",
+    "seconds": 26388,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 10,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-02-10",
+    "worker": "Tomasz Wilk",
+    "job": "2009",
+    "seconds": 27000,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 11,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-02-11",
+    "worker": "Priti Nair",
+    "job": "2010",
+    "seconds": 28800,
+    "notes": "Late finish"
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 12,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-02-12",
+    "worker": "Gareth Pugh",
+    "job": "2011",
+    "seconds": 15300,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 13,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-02-13",
+    "worker": "Sol Abara",
+    "job": "2012",
+    "seconds": 26388,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 14,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-02-14",
+    "worker": "Tomasz Wilk",
+    "job": "2013",
+    "seconds": 27000,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 15,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-02-15",
+    "worker": "Priti Nair",
+    "job": "2014",
+    "seconds": 28800,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 16,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-02-16",
+    "worker": "Gareth Pugh",
+    "job": "2015",
+    "seconds": 15300,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 17,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-02-17",
+    "worker": "Sol Abara",
+    "job": "2016",
+    "seconds": 26388,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 18,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-02-18",
+    "worker": "Tomasz Wilk",
+    "job": "2017",
+    "seconds": 27000,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 19,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-02-19",
+    "worker": "Priti Nair",
+    "job": "2018",
+    "seconds": 28800,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 20,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-02-20",
+    "worker": "Gareth Pugh",
+    "job": "2019",
+    "seconds": 15300,
+    "notes": "Late finish"
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 21,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-02-21",
+    "worker": "Sol Abara",
+    "job": "2020",
+    "seconds": 26388,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 22,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-02-22",
+    "worker": "Tomasz Wilk",
+    "job": "2021",
+    "seconds": 27000,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 23,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-02-23",
+    "worker": "Priti Nair",
+    "job": "2022",
+    "seconds": 28800,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 24,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-02-24",
+    "worker": "Gareth Pugh",
+    "job": "2023",
+    "seconds": 15300,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 25,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-02-25",
+    "worker": "Sol Abara",
+    "job": "2024",
+    "seconds": 26388,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 26,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-02-26",
+    "worker": "Tomasz Wilk",
+    "job": "2025",
+    "seconds": 27000,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 27,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-02-27",
+    "worker": "Priti Nair",
+    "job": "2026",
+    "seconds": 28800,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 28,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-02-28",
+    "worker": "Gareth Pugh",
+    "job": "2027",
+    "seconds": 15300,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 29,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-03-01",
+    "worker": "Sol Abara",
+    "job": "2028",
+    "seconds": 26388,
+    "notes": "Late finish"
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 30,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-03-02",
+    "worker": "Tomasz Wilk",
+    "job": "2029",
+    "seconds": 27000,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 31,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-03-03",
+    "worker": "Priti Nair",
+    "job": "2030",
+    "seconds": 28800,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 32,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-03-04",
+    "worker": "Gareth Pugh",
+    "job": "2001",
+    "seconds": 15300,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 33,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-03-05",
+    "worker": "Sol Abara",
+    "job": "2002",
+    "seconds": 26388,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 34,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-03-06",
+    "worker": "Tomasz Wilk",
+    "job": "2003",
+    "seconds": 27000,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 35,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-03-07",
+    "worker": "Priti Nair",
+    "job": "2004",
+    "seconds": 28800,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 36,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-03-08",
+    "worker": "Gareth Pugh",
+    "job": "2005",
+    "seconds": 15300,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 37,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-03-09",
+    "worker": "Sol Abara",
+    "job": "2006",
+    "seconds": 26388,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 38,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-03-10",
+    "worker": "Tomasz Wilk",
+    "job": "2007",
+    "seconds": 27000,
+    "notes": "Late finish"
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 39,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-03-11",
+    "worker": "Priti Nair",
+    "job": "2008",
+    "seconds": 28800,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 40,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-03-12",
+    "worker": "Gareth Pugh",
+    "job": "2009",
+    "seconds": 15300,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 41,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-03-13",
+    "worker": "Sol Abara",
+    "job": "2010",
+    "seconds": 26388,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 42,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-03-14",
+    "worker": "Tomasz Wilk",
+    "job": "2011",
+    "seconds": 27000,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 43,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-03-15",
+    "worker": "Priti Nair",
+    "job": "2012",
+    "seconds": 28800,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 44,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-03-16",
+    "worker": "Gareth Pugh",
+    "job": "2013",
+    "seconds": 15300,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 45,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-03-17",
+    "worker": "Sol Abara",
+    "job": "2014",
+    "seconds": 26388,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 46,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-03-18",
+    "worker": "Tomasz Wilk",
+    "job": "2015",
+    "seconds": 27000,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 47,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-03-19",
+    "worker": "Priti Nair",
+    "job": "2016",
+    "seconds": 28800,
+    "notes": "Late finish"
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 48,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-03-20",
+    "worker": "Gareth Pugh",
+    "job": "2017",
+    "seconds": 15300,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 49,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-03-21",
+    "worker": "Sol Abara",
+    "job": "2018",
+    "seconds": 26388,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 50,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-03-22",
+    "worker": "Tomasz Wilk",
+    "job": "2019",
+    "seconds": 27000,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 51,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-03-23",
+    "worker": "Priti Nair",
+    "job": "2020",
+    "seconds": 28800,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 52,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-03-24",
+    "worker": "Gareth Pugh",
+    "job": "2021",
+    "seconds": 15300,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 53,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-03-25",
+    "worker": "Sol Abara",
+    "job": "2022",
+    "seconds": 26388,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 54,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-03-26",
+    "worker": "Tomasz Wilk",
+    "job": "2023",
+    "seconds": 27000,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 55,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-03-27",
+    "worker": "Priti Nair",
+    "job": "2024",
+    "seconds": 28800,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 56,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-03-28",
+    "worker": "Gareth Pugh",
+    "job": "2025",
+    "seconds": 15300,
+    "notes": "Late finish"
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 57,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-03-29",
+    "worker": "Sol Abara",
+    "job": "2026",
+    "seconds": 26388,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 58,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-03-30",
+    "worker": "Tomasz Wilk",
+    "job": "2027",
+    "seconds": 27000,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 59,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-03-31",
+    "worker": "Priti Nair",
+    "job": "2028",
+    "seconds": 28800,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 60,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-04-01",
+    "worker": "Gareth Pugh",
+    "job": "2029",
+    "seconds": 15300,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Hours",
+   "row": 61,
+   "ends": "imported",
+   "values": {
+    "worked_on": "2026-04-02",
+    "worker": "Sol Abara",
+    "job": "2030",
+    "seconds": 26388,
+    "notes": null
+   }
+  },
+  {
+   "sheet": "Invoices",
+   "row": 2,
+   "ends": "imported",
+   "values": {
+    "number": "INV-501",
+    "issued_on": "2026-03-01",
+    "customer": "Brightwater Dental Ltd",
+    "job": "2001",
+    "net": 18003,
+    "vat": 3601,
+    "gross": 21604,
+    "status": "paid"
+   }
+  },
+  {
+   "sheet": "Invoices",
+   "row": 3,
+   "ends": "imported",
+   "values": {
+    "number": "INV-502",
+    "issued_on": "2026-03-07",
+    "customer": "Tessaly Court Management",
+    "job": "2002",
+    "net": 21728,
+    "vat": 4346,
+    "gross": 26074,
+    "status": "sent"
+   }
+  },
+  {
+   "sheet": "Invoices",
+   "row": 4,
+   "ends": "imported",
+   "values": {
+    "number": "INV-503",
+    "issued_on": "2026-03-13",
+    "customer": "Pennywhistle Nursery",
+    "job": "2003",
+    "net": 25453,
+    "vat": 5091,
+    "gross": 30544,
+    "status": "sent"
+   }
+  },
+  {
+   "sheet": "Invoices",
+   "row": 5,
+   "ends": "imported",
+   "values": {
+    "number": "INV-504",
+    "issued_on": "2026-03-19",
+    "customer": "Mrs D Okonjo",
+    "job": "2004",
+    "net": 29178,
+    "vat": 5836,
+    "gross": 35014,
+    "status": "paid"
+   }
+  },
+  {
+   "sheet": "Invoices",
+   "row": 6,
+   "ends": "imported",
+   "values": {
+    "number": "INV-505",
+    "issued_on": "2026-03-25",
+    "customer": "Harbour & Vine Restaurant",
+    "job": "2005",
+    "net": 32903,
+    "vat": 6581,
+    "gross": 39484,
+    "status": "sent"
+   }
+  },
+  {
+   "sheet": "Invoices",
+   "row": 7,
+   "ends": "imported",
+   "values": {
+    "number": "INV-506",
+    "issued_on": "2026-03-31",
+    "customer": "Kestrel Self Storage",
+    "job": "2006",
+    "net": 36628,
+    "vat": 7326,
+    "gross": 43954,
+    "status": "sent"
+   }
+  },
+  {
+   "sheet": "Invoices",
+   "row": 8,
+   "ends": "imported",
+   "values": {
+    "number": "INV-507",
+    "issued_on": "2026-04-06",
+    "customer": "St Bride's Parish Hall",
+    "job": "2007",
+    "net": 40353,
+    "vat": 8071,
+    "gross": 48424,
+    "status": "paid"
+   }
+  },
+  {
+   "sheet": "Invoices",
+   "row": 9,
+   "ends": "imported",
+   "values": {
+    "number": "INV-508",
+    "issued_on": "2026-04-12",
+    "customer": "Aldous Ferreira",
+    "job": "2008",
+    "net": 44078,
+    "vat": 8816,
+    "gross": 52894,
+    "status": "sent"
+   }
+  },
+  {
+   "sheet": "Invoices",
+   "row": 10,
+   "ends": "imported",
+   "values": {
+    "number": "INV-509",
+    "issued_on": "2026-04-18",
+    "customer": "Brightwater Dental Ltd",
+    "job": "2009",
+    "net": 47803,
+    "vat": 9561,
+    "gross": 57364,
+    "status": "sent"
+   }
+  },
+  {
+   "sheet": "Invoices",
+   "row": 11,
+   "ends": "imported",
+   "values": {
+    "number": "INV-510",
+    "issued_on": "2026-04-24",
+    "customer": "Tessaly Court Management",
+    "job": "2010",
+    "net": 51528,
+    "vat": 10306,
+    "gross": 61834,
+    "status": "paid"
+   }
+  },
+  {
+   "sheet": "Invoices",
+   "row": 12,
+   "ends": "imported",
+   "values": {
+    "number": "INV-511",
+    "issued_on": "2026-04-30",
+    "customer": "Pennywhistle Nursery",
+    "job": "2011",
+    "net": 55253,
+    "vat": 11051,
+    "gross": 66304,
+    "status": "sent"
+   }
+  },
+  {
+   "sheet": "Invoices",
+   "row": 13,
+   "ends": "imported",
+   "values": {
+    "number": "INV-512",
+    "issued_on": "2026-05-06",
+    "customer": "Mrs D Okonjo",
+    "job": "2012",
+    "net": 58978,
+    "vat": 11796,
+    "gross": 70774,
+    "status": "sent"
+   }
+  },
+  {
+   "sheet": "Invoices",
+   "row": 14,
+   "ends": "imported",
+   "values": {
+    "number": "INV-513",
+    "issued_on": "2026-05-12",
+    "customer": "Harbour & Vine Restaurant",
+    "job": "2013",
+    "net": 62703,
+    "vat": 12541,
+    "gross": 75244,
+    "status": "paid"
+   }
+  },
+  {
+   "sheet": "Invoices",
+   "row": 15,
+   "ends": "imported",
+   "values": {
+    "number": "INV-514",
+    "issued_on": "2026-05-18",
+    "customer": "Kestrel Self Storage",
+    "job": "2014",
+    "net": 66428,
+    "vat": 13286,
+    "gross": 79714,
+    "status": "sent"
+   }
+  },
+  {
+   "sheet": "Invoices",
+   "row": 16,
+   "ends": "imported",
+   "values": {
+    "number": "INV-515",
+    "issued_on": "2026-05-24",
+    "customer": "St Bride's Parish Hall",
+    "job": "2015",
+    "net": 70153,
+    "vat": 14031,
+    "gross": 84184,
+    "status": "sent"
+   }
+  },
+  {
+   "sheet": "Invoices",
+   "row": 17,
+   "ends": "imported",
+   "values": {
+    "number": "INV-516",
+    "issued_on": "2026-05-30",
+    "customer": "Aldous Ferreira",
+    "job": "2016",
+    "net": 73878,
+    "vat": 14776,
+    "gross": 88654,
+    "status": "paid"
+   }
+  },
+  {
+   "sheet": "Invoices",
+   "row": 18,
+   "ends": "imported",
+   "values": {
+    "number": "INV-517",
+    "issued_on": "2026-06-05",
+    "customer": "Brightwater Dental Ltd",
+    "job": "2017",
+    "net": 77603,
+    "vat": 15521,
+    "gross": 93124,
+    "status": "sent"
+   }
+  },
+  {
+   "sheet": "Invoices",
+   "row": 19,
+   "ends": "imported",
+   "values": {
+    "number": "INV-518",
+    "issued_on": "2026-06-11",
+    "customer": "Tessaly Court Management",
+    "job": "2018",
+    "net": 81328,
+    "vat": 16266,
+    "gross": 97594,
+    "status": "sent"
+   }
+  },
+  {
+   "sheet": "Invoices",
+   "row": 20,
+   "ends": "imported",
+   "values": {
+    "number": "INV-519",
+    "issued_on": "2026-06-17",
+    "customer": "Pennywhistle Nursery",
+    "job": "2019",
+    "net": 85053,
+    "vat": 17011,
+    "gross": 102064,
+    "status": "paid"
+   }
+  },
+  {
+   "sheet": "Invoices",
+   "row": 21,
+   "ends": "imported",
+   "values": {
+    "number": "INV-520",
+    "issued_on": "2026-06-23",
+    "customer": "Mrs D Okonjo",
+    "job": "2020",
+    "net": 88778,
+    "vat": 17756,
+    "gross": 106534,
+    "status": "sent"
+   }
+  }
+ ],
+ "listed": [
+  {
+   "kind": "totals row",
+   "sheet": "Jobs",
+   "row": 33,
+   "text": "Total"
+  }
+ ],
+ "money": {
+  "Staff|rate": 15175,
+  "Jobs|price": 2160375,
+  "Invoices|net": 1067810,
+  "Invoices|vat": 213570,
+  "Invoices|gross": 1281380
+ }
+}

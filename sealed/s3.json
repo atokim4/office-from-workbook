@@ -1,0 +1,476 @@
+{
+ "rows": [
+  {
+   "sheet": "Work 2025-26",
+   "row": 2,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "customer": "Hollowell Estates",
+    "title": "Re-slate north pitch",
+    "site": "Hollowell Barn",
+    "status": "done",
+    "price": 745000,
+    "number": "0071",
+    "starts_on": "2025-03-25"
+   }
+  },
+  {
+   "sheet": "Work 2025-26",
+   "row": 3,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "customer": "Mr T Akande",
+    "title": "Ridge tiles",
+    "site": "19 Cobble Lane",
+    "status": "done",
+    "price": 42000,
+    "number": "0072",
+    "starts_on": "2025-04-14"
+   }
+  },
+  {
+   "sheet": "Work 2025-26",
+   "row": 4,
+   "table": "jobs",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Work 2025-26",
+   "row": 5,
+   "table": "jobs",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Work 2025-26",
+   "row": 6,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "customer": "Hollowell Estates",
+    "title": "Gutter clean",
+    "site": "Hollowell Barn",
+    "status": "done",
+    "price": 18000,
+    "number": "0075",
+    "starts_on": "2025-06-30"
+   }
+  },
+  {
+   "sheet": "Work 2025-26",
+   "row": 7,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "customer": "Selina Crabbe",
+    "title": "Chimney flashing",
+    "site": "4 Orchard Bank",
+    "starts_on": "2025-07-07",
+    "status": "done",
+    "price": 36500,
+    "number": "0076"
+   }
+  },
+  {
+   "sheet": "Work 2025-26",
+   "row": 8,
+   "table": "jobs",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Work 2025-26",
+   "row": 9,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "customer": "Ferrybridge Cars",
+    "title": "Skylight reseal",
+    "site": "Ferrybridge Garage",
+    "status": "done",
+    "price": 24000,
+    "number": "0078",
+    "starts_on": "2025-09-22"
+   }
+  },
+  {
+   "sheet": "Work 2025-26",
+   "row": 10,
+   "table": "jobs",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Work 2025-26",
+   "row": 11,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "customer": "Lydgate Parish Council",
+    "title": "Pavilion tiles",
+    "site": "Recreation Ground",
+    "status": "in progress",
+    "price": 216000,
+    "notes": "Scaffold by others",
+    "number": "0080",
+    "starts_on": "2025-11-17"
+   }
+  },
+  {
+   "sheet": "Work 2025-26",
+   "row": 12,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "customer": "Selina Crabbe",
+    "title": "Soffits and fascias",
+    "site": "4 Orchard Bank",
+    "status": "booked",
+    "price": 172500,
+    "number": "0081",
+    "starts_on": "2026-01-19"
+   }
+  },
+  {
+   "sheet": "Work 2025-26",
+   "row": 13,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "customer": "Novak Joinery Works",
+    "title": "Lead valley",
+    "site": "Unit 12, Mill Trading Estate",
+    "status": "booked",
+    "price": 89000,
+    "number": "0082",
+    "starts_on": "2026-02-09"
+   }
+  },
+  {
+   "sheet": "Work 2025-26",
+   "row": 14,
+   "table": "jobs",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "customer": "Hollowell Estates",
+    "title": "Dovecote shingles",
+    "site": "Hollowell Barn",
+    "status": "booked",
+    "price": 264000,
+    "number": "0083",
+    "starts_on": "2026-03-16"
+   }
+  },
+  {
+   "sheet": "Invoices sent",
+   "row": 5,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "CR501",
+    "issued_on": "2025-04-02",
+    "customer": "Hollowell Estates",
+    "net": 745000,
+    "vat": 149000,
+    "gross": 894000,
+    "status": "paid",
+    "job": "0071"
+   }
+  },
+  {
+   "sheet": "Invoices sent",
+   "row": 6,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "CR502",
+    "issued_on": "2025-04-16",
+    "customer": "Mr T Akande",
+    "net": 42000,
+    "vat": 8400,
+    "gross": 50400,
+    "status": "paid",
+    "job": "0072"
+   }
+  },
+  {
+   "sheet": "Invoices sent",
+   "row": 7,
+   "table": "invoices",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Invoices sent",
+   "row": 8,
+   "table": "invoices",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Invoices sent",
+   "row": 9,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "CR505",
+    "issued_on": "2025-07-01",
+    "customer": "Hollowell Estates",
+    "net": 18000,
+    "vat": 3600,
+    "gross": 21600,
+    "status": "paid",
+    "job": "0075"
+   }
+  },
+  {
+   "sheet": "Invoices sent",
+   "row": 10,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "CR506",
+    "issued_on": "2025-07-15",
+    "customer": "Selina Crabbe",
+    "net": 36500,
+    "vat": 7300,
+    "gross": 43800,
+    "status": "paid",
+    "job": "0076"
+   }
+  },
+  {
+   "sheet": "Invoices sent",
+   "row": 11,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "CR507",
+    "issued_on": "2025-09-30",
+    "customer": "Ferrybridge Cars",
+    "net": 24000,
+    "vat": 4800,
+    "gross": 28800,
+    "status": "unpaid",
+    "job": "0078"
+   }
+  },
+  {
+   "sheet": "Invoices sent",
+   "row": 12,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "CR508",
+    "issued_on": "2025-10-14",
+    "customer": "Lydgate Parish Council",
+    "net": 9500,
+    "vat": 1900,
+    "gross": 11400,
+    "status": "unpaid"
+   }
+  },
+  {
+   "sheet": "Invoices sent",
+   "row": 13,
+   "table": "invoices",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Invoices sent",
+   "row": 14,
+   "table": "invoices",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Invoices sent",
+   "row": 15,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": false,
+   "values": {
+    "number": "CR511",
+    "issued_on": "2025-12-19",
+    "customer": "Selina Crabbe",
+    "net": 15000,
+    "status": "unpaid",
+    "vat": 3000,
+    "gross": 18000
+   }
+  },
+  {
+   "sheet": "Invoices sent",
+   "row": 16,
+   "table": "invoices",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "number": "CR512",
+    "issued_on": "2026-01-13",
+    "customer": "Selina Crabbe",
+    "net": 7500,
+    "vat": 1500,
+    "gross": 9000,
+    "status": "unpaid"
+   }
+  },
+  {
+   "sheet": "Contacts",
+   "row": 2,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Hollowell Estates",
+    "contact": "Giles Rudd",
+    "phone": "01632960301",
+    "email": "giles@hollowell.example",
+    "address": "Estate Office, Hollowell",
+    "postcode": "ZZ6 1BA"
+   }
+  },
+  {
+   "sheet": "Contacts",
+   "row": 3,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Mr T Akande",
+    "phone": "01632960302",
+    "email": "akande@mail.example",
+    "address": "19 Cobble Lane",
+    "postcode": "ZZ6 1BB"
+   }
+  },
+  {
+   "sheet": "Contacts",
+   "row": 4,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Ferrybridge Cars",
+    "contact": "Lou",
+    "phone": "01632960303",
+    "email": "lou@ferrybridge.example",
+    "address": "Ferrybridge Garage",
+    "postcode": "ZZ6 1BC"
+   }
+  },
+  {
+   "sheet": "Contacts",
+   "row": 5,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Lydgate Parish Council",
+    "contact": "The Clerk",
+    "phone": "01632960304",
+    "email": "clerk@lydgate.example",
+    "address": "Village Hall",
+    "postcode": "ZZ6 1BD"
+   }
+  },
+  {
+   "sheet": "Contacts",
+   "row": 6,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Selina Crabbe",
+    "phone": "01632960305",
+    "address": "4 Orchard Bank",
+    "postcode": "ZZ6 1BE"
+   }
+  },
+  {
+   "sheet": "Contacts",
+   "row": 7,
+   "table": "customers",
+   "ends": "imported",
+   "clean": true,
+   "values": {
+    "name": "Novak Joinery Works",
+    "contact": "Petra Novak",
+    "phone": "01632960306",
+    "email": "petra@novakjoinery.example",
+    "address": "Unit 12, Mill Trading Estate",
+    "postcode": "ZZ6 1BF"
+   }
+  },
+  {
+   "sheet": "Contacts",
+   "row": 8,
+   "table": "customers",
+   "ends": "merged",
+   "clean": false,
+   "into": "Contacts row 4"
+  },
+  {
+   "sheet": "Contacts",
+   "row": 9,
+   "table": "customers",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Contacts",
+   "row": 10,
+   "table": "customers",
+   "ends": "needs_you",
+   "clean": false
+  },
+  {
+   "sheet": "Contacts",
+   "row": 11,
+   "table": "customers",
+   "ends": "needs_you",
+   "clean": false
+  }
+ ],
+ "listed": [
+  {
+   "sheet": "Work 2025-26",
+   "text": "Slates come from the yard at Penmoor, ask for Vic"
+  },
+  {
+   "sheet": "Invoices sent",
+   "text": "Invoice register - Crowstep Roofing"
+  },
+  {
+   "sheet": "Invoices sent",
+   "text": "Amounts"
+  },
+  {
+   "sheet": "Invoices sent",
+   "text": "Total"
+  },
+  {
+   "sheet": "Invoices sent",
+   "text": "Rang twice about this one, cheque promised"
+  }
+ ]
+}

@@ -1,0 +1,252 @@
+{
+ "rows": [
+  {
+   "sheet": "Quotes",
+   "row": 2,
+   "ends": "imported",
+   "values": {
+    "number": "Q2",
+    "customer": "Kestrel Self Storage",
+    "quoted_on": "2026-04-25",
+    "net": 10000
+   }
+  },
+  {
+   "sheet": "Quotes",
+   "row": 3,
+   "ends": "imported",
+   "values": {
+    "number": "Q3",
+    "customer": "Kestrel Self Storage",
+    "quoted_on": "2026-04-25",
+    "net": 10000
+   }
+  },
+  {
+   "sheet": "Quotes",
+   "row": 4,
+   "ends": "imported",
+   "values": {
+    "number": "Q4",
+    "customer": "Kestrel Self Storage",
+    "quoted_on": "2026-04-04",
+    "net": 10000
+   }
+  },
+  {
+   "sheet": "Quotes",
+   "row": 5,
+   "ends": "needs_you",
+   "why": "can be"
+  },
+  {
+   "sheet": "Quotes",
+   "row": 6,
+   "ends": "imported",
+   "values": {
+    "number": "Q6",
+    "customer": "Kestrel Self Storage",
+    "quoted_on": "2026-04-03",
+    "net": 10000
+   }
+  },
+  {
+   "sheet": "Quotes",
+   "row": 7,
+   "ends": "imported",
+   "values": {
+    "number": "Q7",
+    "customer": "Kestrel Self Storage",
+    "quoted_on": "2026-04-03",
+    "net": 10000
+   }
+  },
+  {
+   "sheet": "Quotes",
+   "row": 8,
+   "ends": "imported",
+   "values": {
+    "number": "Q8",
+    "customer": "Kestrel Self Storage",
+    "quoted_on": "2026-04-03",
+    "net": 10000
+   }
+  },
+  {
+   "sheet": "Quotes",
+   "row": 9,
+   "ends": "imported",
+   "values": {
+    "number": "Q9",
+    "customer": "Kestrel Self Storage",
+    "quoted_on": "2026-04-03",
+    "net": 10000
+   }
+  },
+  {
+   "sheet": "Quotes",
+   "row": 10,
+   "ends": "imported",
+   "values": {
+    "number": "Q10",
+    "customer": "Kestrel Self Storage",
+    "quoted_on": "2026-04-03",
+    "net": 10000
+   }
+  },
+  {
+   "sheet": "Quotes",
+   "row": 11,
+   "ends": "imported",
+   "values": {
+    "number": "Q11",
+    "customer": "Kestrel Self Storage",
+    "quoted_on": "2026-04-03",
+    "net": 10000
+   }
+  },
+  {
+   "sheet": "Quotes",
+   "row": 12,
+   "ends": "imported",
+   "values": {
+    "number": "Q12",
+    "customer": "Kestrel Self Storage",
+    "quoted_on": "2026-04-16",
+    "net": 10000
+   }
+  },
+  {
+   "sheet": "Quotes",
+   "row": 13,
+   "ends": "imported",
+   "values": {
+    "number": "Q13",
+    "customer": "Kestrel Self Storage",
+    "quoted_on": "2026-04-03",
+    "net": 10000
+   }
+  },
+  {
+   "sheet": "Quotes",
+   "row": 14,
+   "ends": "needs_you",
+   "why": "can be"
+  },
+  {
+   "sheet": "Quotes",
+   "row": 15,
+   "ends": "needs_you",
+   "why": "not a possible"
+  },
+  {
+   "sheet": "Quotes",
+   "row": 16,
+   "ends": "needs_you",
+   "why": "can't be read"
+  },
+  {
+   "sheet": "Quotes",
+   "row": 17,
+   "ends": "needs_you",
+   "why": "can't be read"
+  },
+  {
+   "sheet": "Quotes",
+   "row": 18,
+   "ends": "needs_you",
+   "why": "not a likely"
+  },
+  {
+   "sheet": "Quotes",
+   "row": 19,
+   "ends": "imported",
+   "values": {
+    "number": "Q19",
+    "customer": "Kestrel Self Storage",
+    "quoted_on": "2026-05-20",
+    "net": 10000
+   }
+  },
+  {
+   "sheet": "Quotes",
+   "row": 20,
+   "ends": "imported",
+   "values": {
+    "number": "Q20",
+    "customer": "Kestrel Self Storage",
+    "quoted_on": "2028-02-29",
+    "net": 10000
+   }
+  },
+  {
+   "sheet": "Quotes",
+   "row": 21,
+   "ends": "imported",
+   "values": {
+    "number": "Q21",
+    "customer": "Kestrel Self Storage",
+    "quoted_on": "2026-06-14",
+    "net": 10000
+   }
+  },
+  {
+   "sheet": "Visits",
+   "row": 2,
+   "ends": "needs_you",
+   "why": "swapped"
+  },
+  {
+   "sheet": "Visits",
+   "row": 3,
+   "ends": "needs_you",
+   "why": "swapped"
+  },
+  {
+   "sheet": "Visits",
+   "row": 4,
+   "ends": "imported",
+   "values": {
+    "number": "4",
+    "starts_on": "2026-07-07",
+    "ends_on": "2026-06-05"
+   }
+  },
+  {
+   "sheet": "Visits",
+   "row": 5,
+   "ends": "needs_you",
+   "why": "swapped"
+  },
+  {
+   "sheet": "Visits",
+   "row": 6,
+   "ends": "needs_you",
+   "why": "swapped"
+  },
+  {
+   "sheet": "Visits",
+   "row": 7,
+   "ends": "imported",
+   "values": {
+    "number": "7",
+    "starts_on": "2026-04-17",
+    "ends_on": "2026-06-05"
+   }
+  },
+  {
+   "sheet": "Visits",
+   "row": 8,
+   "ends": "imported",
+   "values": {
+    "number": "8",
+    "starts_on": "2026-05-28",
+    "ends_on": "2026-06-05"
+   }
+  }
+ ],
+ "listed": [],
+ "money": {
+  "Quotes|net": 200000
+ }
+}
