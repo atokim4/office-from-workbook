@@ -245,3 +245,13 @@ mark { background: var(--earth); color: var(--ink); padding: 0 .25rem; border-ra
     .paper { box-shadow: none; padding: 0; max-width: none; }
     a { color: inherit; text-decoration: none; }
 }
+
+/* Public demo */
+.who { display: grid; gap: .125rem; text-align: left; padding: .75rem .875rem; border: 1px solid var(--neutral); border-radius: var(--r); background: var(--paper); }
+.who:hover:not(:disabled) { background: var(--neutral-pale); }
+.who b { color: var(--neutral); }
+.who span { font-size: .875rem; color: var(--soft); }
+.login .tick { display: flex; gap: .5rem; align-items: center; font-weight: 400; }
+.login .tick input { width: 1.125rem; height: 1.125rem; min-height: 0; margin: 0; }
+.demo { margin: 0 0 1.25rem; }
+@media (max-width: 560px) { .books li { flex-wrap: wrap; } .books li > :first-child { flex-basis: 100%; } }

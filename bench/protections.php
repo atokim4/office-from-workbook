@@ -105,6 +105,18 @@ $cuts = [
     ['cells are counted before the file is opened', 'PackageCheck', '$filled > WorkbookReader::MAX_CELLS', 'false', 'RulesTest'],
     ['one import at a time', 'ImportService', "DB::table('import_gate')->where('id', 1)->lockForUpdate()->first();", '', 'RaceTest'],
     ['number of parts is limited', 'PackageCheck', '$zip->numFiles > self::MAX_PARTS', 'false', 'RulesTest'],
+    ['demo: only signed cookies open a copy', '../Demo/Visitors', 'if (! hash_equals($this->sign($m[1]), $m[2])) {', 'if (false) {', 'DemoTest'],
+    ['demo: a cookie is never a path', '../Demo/Visitors', '~\\A([a-f0-9]{32})\\.([a-f0-9]{64})\\z~', '~^(.+)\\.([a-f0-9]{64})$~', 'DemoTest'],
+    ['demo: each visitor has a database', '../Http/Middleware/DemoVisitor', '"$visitors->folder/office.sqlite"', "config('demo.folder').'/template.sqlite'", 'DemoTest'],
+    ['demo: each visitor has a folder for files', '../Http/Middleware/DemoVisitor', "'filesystems.disks.local.root' =>", "'unused' =>", 'DemoTest'],
+    ['demo: no uploads', '../Http/Controllers/ImportController', "Demo::closed('This demo takes", "strlen('This demo takes", 'DemoTest'],
+    ['demo: logins stay', '../Http/Controllers/LoginsController', "Demo::closed(self::FIXED);\n\n        return response()", 'return response()', 'DemoTest'],
+    ['demo: no password sign-in', '../Http/Controllers/SessionController', "Demo::closed('This demo has", "strlen('This demo has", 'DemoTest'],
+    ['demo: copies are counted', '../Demo/Visitors', '$over <= 0', 'true', 'DemoTest'],
+    ['demo: recent copies stay', '../Demo/Visitors', "\$last < time() - config('demo.idle') &&", '', 'DemoTest'],
+    ['demo: a copy at work stays', '../Demo/Visitors', '! flock($lock, LOCK_EX | LOCK_NB)', 'false', 'DemoTest'],
+    ['demo: a copy has a size limit', '../Http/Middleware/DemoVisitor', '$visitors->isFull()', 'false', 'DemoTest'],
+    ['demo: pages without a copy reach no data', '../Http/Middleware/DemoVisitor', "'database.connections.sqlite.database' => ':memory:'", "'database.connections.sqlite.database' => config('demo.folder').'/template.sqlite'", 'DemoTest'],
 ];
 
 $env = 'DB_IS_MIGRATED=1 DB_DATABASE='.escapeshellarg($database).' ';

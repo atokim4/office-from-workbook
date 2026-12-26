@@ -3,6 +3,7 @@ import { ref } from 'vue';
 import { api, get, session } from '../api';
 import { useAction, useLoad } from '../load';
 import State from '../parts/State.vue';
+import { demoDay } from '../format';
 import StaffPicker from '../parts/StaffPicker.vue';
 
 const ROLES = { owner: 'Owner: everything, pay and workbooks included', office: 'Office: everything except pay, workbooks and logins', worker: 'Field worker: own jobs and hours, no prices' };
@@ -24,7 +25,7 @@ const remove = () => window.confirm(`Remove the login of ${form.value.name}? The
 </script>
 
 <template>
-    <div class="top"><h1>Logins</h1><button v-if="!form" type="button" class="go" @click="start()">New login</button></div>
+    <div class="top"><h1>Logins</h1><button v-if="!form && !demoDay" type="button" class="go" @click="start()">New login</button></div>
     <form v-if="form" class="fields panel" @submit.prevent="save">
         <label>Name<input v-model="form.name" required maxlength="190"><em v-if="wrong.name">{{ wrong.name }}</em></label>
         <label>Email<input v-model="form.email" type="email" required><em v-if="wrong.email">{{ wrong.email }}</em></label>
@@ -34,8 +35,9 @@ const remove = () => window.confirm(`Remove the login of ${form.value.name}? The
         <p v-if="failed" class="problem" role="alert">{{ failed }}</p>
         <div class="acts long"><button class="go" :disabled="busy">Save</button><button type="button" class="second" @click="form = null">Cancel</button><button v-if="form.id && form.id !== session.user.id" type="button" class="second" @click="remove">Remove this login</button></div>
     </form>
+    <p v-if="demoDay" class="note">Logins can't be changed in this demo.</p>
     <State v-bind="{ loading, error, has: !!data }" @again="load" />
     <ul v-if="data" class="rows">
-        <li v-for="u in data" :key="u.id"><span><b>{{ u.name }}</b> <span>{{ u.email }}</span><small>{{ ROLES[u.role] }}</small></span><button type="button" class="plain" @click="start(u)">Change</button></li>
+        <li v-for="u in data" :key="u.id"><span><b>{{ u.name }}</b> <span>{{ u.email }}</span><small>{{ ROLES[u.role] }}</small></span><button v-if="!demoDay" type="button" class="plain" @click="start(u)">Change</button></li>
     </ul>
 </template>

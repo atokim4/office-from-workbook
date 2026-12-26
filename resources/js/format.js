@@ -14,8 +14,11 @@ export function hours(seconds) {
     return `${Math.floor(minutes / 60)} h${minutes % 60 ? ` ${minutes % 60} min` : ''}`;
 }
 
+/** Set in the public demo only, where the calendar stands still. */
+export const demoDay = document.querySelector('meta[name="demo-today"]')?.content;
+
 /** The day in the UK, wherever the browser is. */
-export const today = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London' }).format(new Date());
+export const today = () => demoDay ?? new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London' }).format(new Date());
 
 export function addDays(iso, n) {
     const d = new Date(`${iso}T00:00Z`);

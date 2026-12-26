@@ -4,6 +4,8 @@ import { useRouter } from 'vue-router';
 import { api, get } from '../api';
 import { count } from '../format';
 import { useAction, useLoad } from '../load';
+import { demoDay } from '../format';
+import DemoWorkbooks from '../parts/DemoWorkbooks.vue';
 import State from '../parts/State.vue';
 
 const router = useRouter();
@@ -23,7 +25,8 @@ const counts = (i) => JSON.parse(i.counts ?? '{}');
 <template>
     <h1>Workbooks</h1>
     <p>Bring in the firm's Excel file. You see what would happen to every row before anything is added.</p>
-    <label class="drop" :class="{ over, busy }" @dragover.prevent="over = true" @dragleave="over = false" @drop.prevent="over = false; send($event.dataTransfer.files[0])">
+    <DemoWorkbooks v-if="demoDay" />
+    <label v-else class="drop" :class="{ over, busy }" @dragover.prevent="over = true" @dragleave="over = false" @drop.prevent="over = false; send($event.dataTransfer.files[0])">
         <b>{{ busy ? 'Sending the workbook…' : 'Choose a workbook' }}</b>
         <span>or drop it here. Excel .xlsx, up to 10 MB, no macros.</span>
         <input type="file" accept=".xlsx" :disabled="busy" @change="send($event.target.files[0]); $event.target.value = ''">

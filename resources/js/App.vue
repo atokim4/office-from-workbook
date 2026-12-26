@@ -2,6 +2,8 @@
 import { computed, ref, watch } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 import { api, session } from './api';
+import { day, demoDay } from './format';
+import DemoLogin from './pages/DemoLogin.vue';
 import Login from './pages/Login.vue';
 
 const route = useRoute();
@@ -24,7 +26,7 @@ async function signOut() {
 
 <template>
     <p v-if="!session.ready" class="wait" role="status">Opening…</p>
-    <Login v-else-if="!session.user" />
+    <component :is="demoDay ? DemoLogin : Login" v-else-if="!session.user" />
     <div v-else class="shell" :class="{ worker: session.user.role === 'worker' }">
         <a class="skip" href="#main">Skip to the page</a>
         <header class="rail">
@@ -36,9 +38,9 @@ async function signOut() {
             <div class="me" :class="{ open }">
                 <span>{{ session.user.name }}</span>
                 <a href="/api/export" download>{{ session.user.role === 'worker' ? 'My jobs and hours (.xlsx)' : 'Export to .xlsx' }}</a>
-                <button type="button" @click="signOut">Sign out</button>
+                <button type="button" @click="signOut">{{ demoDay ? 'Be someone else' : 'Sign out' }}</button>
             </div>
         </header>
-        <main id="main" tabindex="-1"><RouterView :key="route.path" /></main>
+        <main id="main" tabindex="-1"><p v-if="demoDay" class="small demo">Demo with a made-up firm. Changes stay in your own copy. It is always {{ day(demoDay) }} here.</p><RouterView :key="route.path" /></main>
     </div>
 </template>

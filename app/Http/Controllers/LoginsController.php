@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Demo\Demo;
 use App\Models\User;
 use App\Office\Access;
 use App\Office\Refused;
@@ -12,6 +13,8 @@ use Illuminate\Validation\Rule;
 /** Who may sign in, and as what. Owner only. */
 class LoginsController
 {
+    private const string FIXED = 'Logins can\'t be changed in this demo.';
+
     private const array SHOWN = ['id', 'name', 'email', 'role', 'staff_id'];
 
     public function index(Request $request)
@@ -24,6 +27,7 @@ class LoginsController
     public function store(Request $request)
     {
         Access::of($request->user())->owner();
+        Demo::closed(self::FIXED);
 
         return response()->json($this->save(new User, $request, true), 201);
     }
@@ -31,6 +35,7 @@ class LoginsController
     public function update(Request $request, int $id)
     {
         Access::of($request->user())->owner();
+        Demo::closed(self::FIXED);
 
         return $this->save($this->find($id), $request, false);
     }
@@ -38,6 +43,7 @@ class LoginsController
     public function destroy(Request $request, int $id)
     {
         Access::of($request->user())->owner();
+        Demo::closed(self::FIXED);
         if ($id === $request->user()->id) {
             throw new Refused('You can\'t remove your own login.');
         }

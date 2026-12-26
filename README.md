@@ -7,7 +7,7 @@ filled row ends as **imported**, **merged** (into what, and why) or **needs you*
 rows in the file against rows in the app, and each money column to the penny. What isn't a record, such as totals, notes, comments or
 unknown columns, is listed word for word.
 
-![The import page: 127 rows in the workbook, 93 imported, 1 merged, 33 need an answer, and the first questions](pictures/import-done-1280.png)
+![The import page: 126 rows in the workbook, 94 imported, 1 merged, 31 need an answer, and the first questions](pictures/import-done-1280.png)
 
 - When something can be read two ways (`03/04/2026`, two customers called J Smith, a formula whose stored value is stale) it asks. It doesn't guess.
 - One transaction for the whole import. The stored amounts are added up again before it may finish.
@@ -38,6 +38,21 @@ then `DEMO_WORKBOOK=/tmp/office.xlsx php artisan migrate:fresh --seed`.
 
 For MySQL 8.4 fill in the `DB_` lines in `.env`. PHP accepts uploads up to 2 MB unless `upload_max_filesize` and `post_max_size` say otherwise; the app's own limit is 10 MB.
 
+### As a public demo
+
+`DEMO=1` makes it safe to leave open to strangers. Every visitor gets a copy of the database, chosen by a signed cookie before session and login start;
+there are no uploads, passwords or changes to logins, only three made-up workbooks to bring in; old copies make room for new ones, and it is always 28 December 2026.
+
+```sh
+export DEMO=1
+php artisan demo:prepare  # the starting copy
+php artisan serve
+```
+
+The `Dockerfile` does the same with FrankenPHP and needs `APP_KEY` and `PORT`. The image itself hasn't been built yet: its steps and its `deploy/Caddyfile` were
+run by hand, with 10 visitors importing at once it used 158 MB. Someone who opens 200 copies on purpose can keep others out for ten minutes.
+`node front/build.mjs https://ADDRESS` makes a static front page that wakes a sleeping host.
+
 ## What is in it
 
 - **The import page:** what would happen to every row before anything is added, the questions grouped so that one answer settles all rows that ask
@@ -57,9 +72,9 @@ Money is whole pence everywhere. VAT is worked out once per rate on the sum of i
 
 | What | How |
 |---|---|
-| 96 tests, on SQLite and on MySQL 8.4 | `bench/test.sh`, `bench/test.sh mysql` |
-| Each of 86 protections is taken out in a copy; a named test must fail | `bench/protections.sh` (MySQL) |
-| Two walks in a real browser, also for page errors and pages wider than the screen | `bench/walk.sh` |
+| 111 tests, on SQLite and on MySQL 8.4 | `bench/test.sh`, `bench/test.sh mysql` |
+| Each of 98 protections is taken out in a copy; a named test must fail | `bench/protections.sh` (MySQL) |
+| Three walks in a real browser, also for page errors and pages wider than the screen | `bench/walk.sh` |
 | The 8 workbooks of the blind test | `bench/sealed.sh` |
 
 They need bash, Python 3 and, for the walks, Chrome. For MySQL set `DB_USERNAME`, `DB_PASSWORD` and `DB_HOST` or `DB_SOCKET`; the scripts make databases called `oap_...`.

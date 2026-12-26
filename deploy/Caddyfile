@@ -1,0 +1,32 @@
+# The public demo: a few PHP threads on purpose, so that ten visitors at once wait a moment instead of using up the memory.
+{
+	admin off
+	auto_https off
+	persist_config off
+	frankenphp {
+		num_threads 3
+		max_wait_time 60s
+		php_ini {
+			memory_limit 96M
+			file_uploads Off
+			post_max_size 1M
+			expose_php Off
+			display_errors Off
+			max_execution_time 60
+			opcache.enable 1
+			opcache.memory_consumption 64
+			opcache.validate_timestamps 0
+		}
+	}
+}
+
+:{$PORT:10000} {
+	root * {$APP_ROOT:/app}/public
+	request_body {
+		max_size 1MB
+	}
+	encode zstd gzip
+	@built path /build/*
+	header @built Cache-Control "public, max-age=31536000, immutable"
+	php_server
+}

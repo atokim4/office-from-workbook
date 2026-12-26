@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Demo\Demo;
 use App\Import\ImportService;
 use App\Import\Plan;
 use App\Import\Unit;
@@ -41,6 +42,7 @@ class ImportController
     public function store(Request $request)
     {
         Access::of($request->user())->owner();
+        Demo::closed('This demo takes no files of your own, so nobody\'s real data ends up in it. Choose one of the workbooks here.');
         $file = $request->validate(['workbook' => 'required|file|max:10240'])['workbook'];
 
         return $this->imports->upload($file->getRealPath(), $file->getClientOriginalName(), $request->user()->id);

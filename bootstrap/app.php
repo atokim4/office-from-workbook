@@ -13,6 +13,9 @@ return Application::configure(basePath: dirname(__DIR__))
     )
     ->withMiddleware(function (Middleware $middleware): void {
         $middleware->append(\App\Http\Middleware\SafeHeaders::class);
+        $middleware->append(\App\Http\Middleware\DemoVisitor::class);
+        // The demo's first request has no session yet, so there is no token to compare. The route exists in the demo only.
+        $middleware->preventRequestForgery(except: ['api/demo/session']);
     })
     ->withExceptions(function (Exceptions $exceptions): void {
         $exceptions->shouldRenderJsonWhen(

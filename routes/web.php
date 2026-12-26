@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\DemoController;
 use App\Http\Controllers\ImportController;
 use App\Http\Controllers\LoginsController;
 use App\Http\Controllers\OfficeController;
@@ -8,6 +9,14 @@ use Illuminate\Support\Facades\Route;
 
 Route::prefix('api')->group(function () {
     Route::post('session', [SessionController::class, 'store']);
+    if (config('demo.on')) {
+        Route::post('demo/session', [DemoController::class, 'enter']);
+        Route::middleware('auth')->group(function () {
+            Route::get('demo/workbooks', [DemoController::class, 'index']);
+            Route::get('demo/workbooks/{key}', [DemoController::class, 'show']);
+            Route::post('demo/workbooks/{key}', [DemoController::class, 'import']);
+        });
+    }
 
     Route::middleware('auth')->group(function () {
         Route::get('session', [SessionController::class, 'show']);

@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Demo\Demo;
 use App\Office\Refused;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
@@ -11,6 +12,7 @@ class SessionController
 {
     public function store(Request $request)
     {
+        Demo::closed('This demo has no passwords. Choose who you want to be.');
         $login = $request->validate(['email' => 'required|email', 'password' => 'required|string']);
         $key = 'login|'.strtolower($login['email']).'|'.$request->ip();
         if (RateLimiter::tooManyAttempts($key, 5)) {
