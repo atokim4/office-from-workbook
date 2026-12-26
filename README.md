@@ -24,13 +24,13 @@ php artisan db:seed       # imports the demo workbook and makes three logins
 php artisan serve         # http://localhost:8000
 ```
 
-| Login | Sees |
+| Email, first part | Sees |
 |---|---|
-| `maeve@larkmoor.example` | owner: everything |
-| `fern@larkmoor.example` | office: everything except pay, workbooks and logins |
-| `tomasz@larkmoor.example` | field worker: own jobs and hours, no prices |
+| `maeve` | owner: everything |
+| `fern` | office: everything except pay, workbooks and logins |
+| `tomasz` | field worker: own jobs and hours, no prices |
 
-The password is `larkmoor-demo` for all three. Open *Workbooks* as Maeve to answer the questions the demo workbook left. To upload a workbook into an
+Each email ends in the made-up domain `larkmoor.example`, and the password is `larkmoor-demo` for all three. Open *Workbooks* as Maeve to answer the questions the demo workbook left. To upload a workbook into an
 empty app instead: `php artisan migrate:fresh --seed --seeder=OwnerSeeder`; there are some in `practice/books`, `sealed` and `database/demo`.
 
 The demo workbook's dates are around 28 December 2026. For one around today: `(cd practice && python3 demo.py /tmp/office.xlsx "$(date +%F)")`,
